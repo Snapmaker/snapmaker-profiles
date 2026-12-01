@@ -76,7 +76,7 @@
         "0.5x271"
     ],
     "printable_height": "270.05",
-    "printer_settings_id": ["Snapmaker U1 0.8 nozzle"],
+    "printer_settings_id": "Snapmaker U1 0.8 nozzle",
     "retract_before_wipe": [
         "0%",
         "0%",
