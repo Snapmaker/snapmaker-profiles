@@ -35,5 +35,5 @@
         "0.4157"
     ],
     "filament_retract_length_toolchange": ["5", "6"],
-    "slow_down_layer_time": ["12"]
+    "slow_down_layer_time": ["4","12"]
 }

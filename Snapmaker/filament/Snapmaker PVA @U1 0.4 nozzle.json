@@ -83,7 +83,7 @@
   "nozzle_temperature_initial_layer": [
     "240"
   ],
-  "slow_down_layer_time": ["7"],
+  "slow_down_layer_time": ["10","7"],
   "textured_plate_temp": ["70"],
   "textured_plate_temp_initial_layer": ["70"],
   "filament_type": [

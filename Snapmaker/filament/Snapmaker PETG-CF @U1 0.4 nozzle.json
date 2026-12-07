@@ -276,7 +276,7 @@
   "slow_down_for_layer_cooling": [
     "1"
   ],
-  "slow_down_layer_time": ["8"],
+  "slow_down_layer_time": ["6","8"],
   "slow_down_min_speed": [
     "10"
   ],
