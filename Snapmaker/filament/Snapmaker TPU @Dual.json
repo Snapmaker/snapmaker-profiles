@@ -31,8 +31,11 @@
     "Snapmaker A350 Dual QSKit (0.6 nozzle)",
     "Snapmaker A350 Dual QSKit (0.8 nozzle)",
     "Snapmaker Artisan (0.4 nozzle)",
+        "Snapmaker Artisan RELOADED (0.4 nozzle)",
     "Snapmaker Artisan (0.6 nozzle)",
-    "Snapmaker Artisan (0.8 nozzle)"
+        "Snapmaker Artisan RELOADED (0.6 nozzle)",
+    "Snapmaker Artisan (0.8 nozzle)",
+        "Snapmaker Artisan RELOADED (0.8 nozzle)"
   ],
   "complete_print_exhaust_fan_speed": [
     "80"
@@ -167,7 +170,7 @@
     "0.4157"
   ],
   "pressure_advance": [
-    "0.01"
+    "0"
   ],
   "slow_down_for_layer_cooling": [
     "0"
