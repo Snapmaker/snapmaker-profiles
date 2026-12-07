@@ -8,7 +8,8 @@
   "setting_id": "3540754477",
   "inherits": "fdm_filament_abs_category",
   "compatible_printers": [
-    "Snapmaker Artisan (0.4 nozzle)"
+    "Snapmaker Artisan (0.4 nozzle)",
+        "Snapmaker Artisan RELOADED (0.4 nozzle)"
   ],
   "compatible_prints": [
     "0.25 Benchy @Snapmaker Artisan (0.4 nozzle)"

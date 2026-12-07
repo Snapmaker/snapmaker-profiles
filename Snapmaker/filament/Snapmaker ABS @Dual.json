@@ -25,7 +25,9 @@
     "Snapmaker A350 Dual QSKit (0.4 nozzle)",
     "Snapmaker A350 Dual QSKit (0.6 nozzle)",
     "Snapmaker Artisan (0.4 nozzle)",
-    "Snapmaker Artisan (0.6 nozzle)"
+        "Snapmaker Artisan RELOADED (0.4 nozzle)",
+    "Snapmaker Artisan (0.6 nozzle)",
+        "Snapmaker Artisan RELOADED (0.6 nozzle)"
   ],
   "compatible_prints": [],
   "complete_print_exhaust_fan_speed": [

@@ -39,9 +39,13 @@
     "Snapmaker A350 Dual QSKit (0.6 nozzle)",
     "Snapmaker A350 Dual QSKit (0.8 nozzle)",
     "Snapmaker Artisan (0.2 nozzle)",
+        "Snapmaker Artisan RELOADED (0.2 nozzle)",
     "Snapmaker Artisan (0.4 nozzle)",
+        "Snapmaker Artisan RELOADED (0.4 nozzle)",
     "Snapmaker Artisan (0.6 nozzle)",
-    "Snapmaker Artisan (0.8 nozzle)"
+        "Snapmaker Artisan RELOADED (0.6 nozzle)",
+    "Snapmaker Artisan (0.8 nozzle)",
+        "Snapmaker Artisan RELOADED (0.8 nozzle)"
   ],
   "filament_flow_ratio": [
     "1.07"
