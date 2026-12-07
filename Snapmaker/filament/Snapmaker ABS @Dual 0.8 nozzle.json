@@ -4,8 +4,8 @@
   "eng_plate_temp_initial_layer": ["0"],
   "eng_plate_temp": ["0"],
   "bed_type": ["Hot Plate"],
-  "textured_plate_temp_initial_layer": ["105"],
-  "textured_plate_temp": ["110"],
+  "textured_plate_temp_initial_layer": ["95"],
+  "textured_plate_temp": ["100"],
   "enable_pressure_advance": [
     "0"
   ],
@@ -66,8 +66,8 @@
   "filament_unloading_speed_start": [
     "35"
   ],
-  "hot_plate_temp": ["110"],
-  "hot_plate_temp_initial_layer": ["105"],
+  "hot_plate_temp": ["100"],
+  "hot_plate_temp_initial_layer": ["95"],
   "overhang_fan_speed": [
     "20"
   ],

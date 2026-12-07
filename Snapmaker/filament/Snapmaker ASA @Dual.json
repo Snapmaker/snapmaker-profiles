@@ -128,8 +128,8 @@
   "filament_z_hop": [
     "0.7"
   ],
-  "hot_plate_temp": ["110"],
-  "hot_plate_temp_initial_layer": ["100"],
+  "hot_plate_temp": ["100"],
+  "hot_plate_temp_initial_layer": ["95"],
   "nozzle_temperature": [
     "255"
   ],
@@ -151,8 +151,8 @@
   "temperature_vitrification": [
     "182"
   ],
-  "textured_plate_temp": ["110"],
-  "textured_plate_temp_initial_layer": ["100"],
+  "textured_plate_temp": ["100"],
+  "textured_plate_temp_initial_layer": ["95"],
   "bed_type": ["Hot Plate"],
   "filament_load_time": [
     "2"

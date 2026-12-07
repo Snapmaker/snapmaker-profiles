@@ -133,8 +133,8 @@
   "filament_vendor": [
     "Snapmaker"
   ],
-  "hot_plate_temp": ["110"],
-  "hot_plate_temp_initial_layer": ["105"],
+  "hot_plate_temp": ["100"],
+  "hot_plate_temp_initial_layer": ["95"],
   "nozzle_temperature_initial_layer": [
     "265"
   ],
@@ -144,8 +144,8 @@
   "pressure_advance": [
     "0"
   ],
-  "textured_plate_temp": ["110"],
-  "textured_plate_temp_initial_layer": ["105"],
+  "textured_plate_temp": ["100"],
+  "textured_plate_temp_initial_layer": ["95"],
   "bed_type": ["Hot Plate"],
   "filament_load_time": [
     "2"

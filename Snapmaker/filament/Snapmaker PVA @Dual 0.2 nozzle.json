@@ -251,7 +251,7 @@
     "0"
   ],
   "hot_plate_temp": ["65"],
-  "hot_plate_temp_initial_layer": ["70"],
+  "hot_plate_temp_initial_layer": ["60"],
   "idle_temperature": [
     "0"
   ],
@@ -309,7 +309,7 @@
     "40"
   ],
   "textured_plate_temp": ["65"],
-  "textured_plate_temp_initial_layer": ["70"],
+  "textured_plate_temp_initial_layer": ["60"],
   "version": "0.0.0.0",
   "bed_type": ["Hot Plate"],
   "filament_load_time": [
