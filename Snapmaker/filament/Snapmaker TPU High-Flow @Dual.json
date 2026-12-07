@@ -42,7 +42,7 @@
     "0.983"
   ],
   "filament_deretraction_speed": [
-    "25"
+    "15"
   ],
   "filament_max_volumetric_speed": [
     "7.6"
@@ -51,7 +51,7 @@
     "0.8"
   ],
   "filament_retraction_speed": [
-    "25"
+    "15"
   ],
   "filament_notes": [
     "!! It needs to be dried before use.\nSnapmaker TPU 95A High-Flow\n"
@@ -170,7 +170,10 @@
   ],
   "pressure_advance": ["0"],
   "slow_down_for_layer_cooling": [
-    "0"
+    "1"
+  ],
+  "slow_down_layer_time": [
+    "12"
   ],
   "supertack_plate_temp": [
     "35"

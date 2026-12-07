@@ -78,7 +78,7 @@
     "1.22"
   ],
   "filament_deretraction_speed": [
-    "25"
+    "15"
   ],
   "filament_end_gcode": [
     ""
@@ -96,7 +96,7 @@
     "35"
   ],
   "filament_max_volumetric_speed": [
-    "4.5"
+    "4.0"
   ],
   "filament_minimal_purge_on_wipe_tower": [
     "0"
@@ -121,7 +121,7 @@
     "nil"
   ],
   "filament_retraction_speed": [
-    "25"
+    "15"
   ],
   "filament_settings_id": [
     "Snapmaker_TPU"
@@ -170,7 +170,10 @@
   ],
   "pressure_advance": ["0"],
   "slow_down_for_layer_cooling": [
-    "0"
+    "1"
+  ],
+  "slow_down_layer_time": [
+    "12"
   ],
   "supertack_plate_temp": [
     "35"

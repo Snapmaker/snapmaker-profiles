@@ -1,0 +1,12 @@
+{
+  "name": "0.20 TPU @Snapmaker Artisan RELOADED (0.4 nozzle)",
+  "type": "process",
+  "from": "system",
+  "instantiation": "true",
+  "inherits": "0.20 Standard @Snapmaker Artisan RELOADED (0.4 nozzle)",
+  "compatible_printers": [
+    "Snapmaker Artisan RELOADED (0.4 nozzle)"
+  ],
+  "initial_layer_speed": "25",
+  "initial_layer_infill_speed": "25"
+}
