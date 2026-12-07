@@ -51,9 +51,7 @@
   "machine_max_jerk_e": [
     "5"
   ],
-  "nozzle_volume": [
-    "143"
-  ],
+  "nozzle_volume": "143",
   "thumbnails": [
     "600x600"
   ],
@@ -71,10 +69,7 @@
   "machine_end_gcode": "; A400 END\nG92 E0\n\n; ---------- 1. 收料 ----------\nG1 E-0.8 F1800\nG0 Z{(max_layer_z + 2.0) < 400 ? (max_layer_z + 2.0) : 400} F2400\nG1 E-2 F1000\n\n; ---------- 2. 抬到净空 ----------\nG0 Z{(max_layer_z + 10.0) < 400 ? (max_layer_z + 10.0) : 400} F2400\n\n; ---------- 3. 关加热 / 风扇 ----------\nM104 T0 S0\nM104 T1 S0\nM140 S0\nM107 P0\nM107 P1\nM220 S100\nM221 T0 S100\nM221 T1 S100\n\n; ---------- 4. 只松 XY ----------\nM84 X Y\n\n;\n; DON'T REMOVE these lines if you're using the smfix (https://github.com/macdylan/SMFix)\n; min_x = [first_layer_print_min_0]\n; min_y = [first_layer_print_min_1]\n; max_x = [first_layer_print_max_0]\n; max_y = [first_layer_print_max_1]\n; max_z = [max_layer_z]\n; total_layer_number = [layer_num]\n;",
   "change_filament_gcode": "{if layer_num >= 0 && previous_extruder != next_extruder}\nM106 P{previous_extruder} S255\nM104 T{next_extruder} S{new_filament_temp}\n{if next_wipe_x > 0}G0 Z{layer_z + 1} F9000{endif}\n{if next_wipe_x > 0}G0 X{next_wipe_x} Y{next_wipe_y} F12000{endif}\nM109 T{next_extruder} C3 W1\nT{next_extruder}\nM107 P{previous_extruder}\n{endif}",
   "before_layer_change_gcode": "; layer_num: [layer_num]\nG92 E0",
-  "retract_length_toolchange": [
-    "16",
-    "16"
-  ],
+  "retract_length_toolchange": ["5", "5"],
   "default_filament_profile": [
     "Snapmaker PETG @Artisan 0.4 nozzle"
   ]

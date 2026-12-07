@@ -141,7 +141,9 @@
   "filament_end_gcode": [
     ""
   ],
-  "filament_flow_ratio": ["0.92"],
+  "filament_flow_ratio": [
+    "0.98"
+  ],
   "filament_flow_support": [
     "standard"
   ],
