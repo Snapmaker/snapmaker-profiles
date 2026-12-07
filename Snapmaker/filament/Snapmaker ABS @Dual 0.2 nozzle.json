@@ -1,13 +1,11 @@
 {
-  "bed_type": [
-    "Textured PEI Plate"
-  ],
-  "textured_plate_temp_initial_layer": [
-    "90"
-  ],
-  "textured_plate_temp": [
-    "90"
-  ],
+  "supertack_plate_temp_initial_layer": ["0"],
+  "supertack_plate_temp": ["0"],
+  "eng_plate_temp_initial_layer": ["0"],
+  "eng_plate_temp": ["0"],
+  "bed_type": ["Hot Plate"],
+  "textured_plate_temp_initial_layer": ["90"],
+  "textured_plate_temp": ["90"],
   "enable_pressure_advance": [
     "0"
   ],
@@ -28,12 +26,8 @@
     "Snapmaker A350 Dual QSKit (0.2 nozzle)",
     "Snapmaker Artisan (0.2 nozzle)"
   ],
-  "hot_plate_temp": [
-    "0"
-  ],
-  "hot_plate_temp_initial_layer": [
-    "0"
-  ],
+  "hot_plate_temp": ["90"],
+  "hot_plate_temp_initial_layer": ["90"],
   "overhang_fan_speed": [
     "80"
   ],

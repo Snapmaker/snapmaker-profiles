@@ -1,7 +1,5 @@
 {
-  "bed_type": [
-    "Textured PEI Plate"
-  ],
+  "bed_type": ["Hot Plate"],
   "type": "filament",
   "from": "system",
   "instantiation": "true",
@@ -64,12 +62,8 @@
   "enable_pressure_advance": [
     "0"
   ],
-  "eng_plate_temp": [
-    "0"
-  ],
-  "eng_plate_temp_initial_layer": [
-    "0"
-  ],
+  "eng_plate_temp": ["0"],
+  "eng_plate_temp_initial_layer": ["0"],
   "fan_cooling_layer_time": [
     "60"
   ],
@@ -151,12 +145,8 @@
   "filament_z_hop_types": [
     "Normal Lift"
   ],
-  "hot_plate_temp": [
-    "0"
-  ],
-  "hot_plate_temp_initial_layer": [
-    "0"
-  ],
+  "hot_plate_temp": ["45"],
+  "hot_plate_temp_initial_layer": ["45"],
   "nozzle_temperature": [
     "200"
   ],
@@ -184,12 +174,8 @@
   "temperature_vitrification": [
     "100"
   ],
-  "textured_plate_temp": [
-    "45"
-  ],
-  "textured_plate_temp_initial_layer": [
-    "45"
-  ],
+  "textured_plate_temp": ["45"],
+  "textured_plate_temp_initial_layer": ["45"],
   "filament_flow_support": [
     "standard"
   ],
@@ -202,10 +188,6 @@
   "graphic_effect_plate_temp_initial_layer": [
     "0"
   ],
-  "supertack_plate_temp": [
-    "0"
-  ],
-  "supertack_plate_temp_initial_layer": [
-    "0"
-  ]
+  "supertack_plate_temp": ["0"],
+  "supertack_plate_temp_initial_layer": ["0"]
 }

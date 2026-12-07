@@ -1,4 +1,6 @@
 {
+  "supertack_plate_temp_initial_layer": ["0"],
+  "supertack_plate_temp": ["0"],
   "compatible_printers": [
     "Snapmaker A250 Dual (0.4 nozzle)",
     "Snapmaker A250 Dual (0.6 nozzle)",
@@ -32,9 +34,7 @@
   "additional_cooling_fan_speed": [
     "0"
   ],
-  "bed_type": [
-    "Textured PEI Plate"
-  ],
+  "bed_type": ["Hot Plate"],
   "chamber_temperature": [
     "60"
   ],
@@ -57,12 +57,8 @@
   "enable_pressure_advance": [
     "0"
   ],
-  "eng_plate_temp": [
-    "0"
-  ],
-  "eng_plate_temp_initial_layer": [
-    "0"
-  ],
+  "eng_plate_temp": ["0"],
+  "eng_plate_temp_initial_layer": ["0"],
   "fan_cooling_layer_time": [
     "65"
   ],
@@ -195,12 +191,8 @@
   "full_fan_speed_layer": [
     "2"
   ],
-  "hot_plate_temp": [
-    "0"
-  ],
-  "hot_plate_temp_initial_layer": [
-    "0"
-  ],
+  "hot_plate_temp": ["80"],
+  "hot_plate_temp_initial_layer": ["80"],
   "is_custom_defined": "0",
   "nozzle_temperature": [
     "260"
@@ -232,10 +224,6 @@
   "temperature_vitrification": [
     "108"
   ],
-  "textured_plate_temp": [
-    "80"
-  ],
-  "textured_plate_temp_initial_layer": [
-    "80"
-  ]
+  "textured_plate_temp": ["80"],
+  "textured_plate_temp_initial_layer": ["80"]
 }

@@ -1,4 +1,6 @@
 {
+  "supertack_plate_temp_initial_layer": ["0"],
+  "supertack_plate_temp": ["0"],
   "compatible_printers": [
     "Snapmaker A250 Dual (0.4 nozzle)",
     "Snapmaker A250 Dual (0.6 nozzle)",
@@ -26,21 +28,15 @@
   "from": "Snapmaker",
   "name": "Snapmaker PETG HF @Artisan 0.4 nozzle",
   "inherits": "Snapmaker PETG HF @Artisan base",
-  "bed_type": [
-    "Textured PEI Plate"
-  ],
+  "bed_type": ["Hot Plate"],
   "close_fan_the_first_x_layers": [
     "2"
   ],
   "enable_pressure_advance": [
     "0"
   ],
-  "eng_plate_temp": [
-    "0"
-  ],
-  "eng_plate_temp_initial_layer": [
-    "0"
-  ],
+  "eng_plate_temp": ["0"],
+  "eng_plate_temp_initial_layer": ["0"],
   "fan_max_speed": [
     "20"
   ],
@@ -128,12 +124,8 @@
   "filament_z_hop_types": [
     "Spiral Lift"
   ],
-  "hot_plate_temp": [
-    "0"
-  ],
-  "hot_plate_temp_initial_layer": [
-    "0"
-  ],
+  "hot_plate_temp": ["75"],
+  "hot_plate_temp_initial_layer": ["80"],
   "is_custom_defined": "0",
   "nozzle_temperature": [
     "230"
@@ -162,10 +154,6 @@
   "temperature_vitrification": [
     "70"
   ],
-  "textured_plate_temp": [
-    "75"
-  ],
-  "textured_plate_temp_initial_layer": [
-    "80"
-  ]
+  "textured_plate_temp": ["75"],
+  "textured_plate_temp_initial_layer": ["80"]
 }

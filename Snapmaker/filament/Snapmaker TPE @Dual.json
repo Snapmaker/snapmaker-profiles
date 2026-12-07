@@ -37,12 +37,8 @@
     "Snapmaker Artisan (0.6 nozzle)",
     "Snapmaker Artisan (0.8 nozzle)"
   ],
-  "hot_plate_temp": [
-    "0"
-  ],
-  "hot_plate_temp_initial_layer": [
-    "0"
-  ],
+  "hot_plate_temp": ["45"],
+  "hot_plate_temp_initial_layer": ["45"],
   "overhang_fan_speed": [
     "65"
   ],
@@ -76,12 +72,8 @@
   "during_print_exhaust_fan_speed": [
     "60"
   ],
-  "eng_plate_temp": [
-    "0"
-  ],
-  "eng_plate_temp_initial_layer": [
-    "0"
-  ],
+  "eng_plate_temp": ["0"],
+  "eng_plate_temp_initial_layer": ["0"],
   "filament_cooling_final_speed": [
     "60"
   ],
@@ -175,24 +167,14 @@
   "slow_down_for_layer_cooling": [
     "0"
   ],
-  "supertack_plate_temp": [
-    "0"
-  ],
-  "supertack_plate_temp_initial_layer": [
-    "0"
-  ],
+  "supertack_plate_temp": ["0"],
+  "supertack_plate_temp_initial_layer": ["0"],
   "temperature_vitrification": [
     "45"
   ],
-  "textured_plate_temp": [
-    "45"
-  ],
-  "textured_plate_temp_initial_layer": [
-    "45"
-  ],
-  "bed_type": [
-    "Textured PEI Plate"
-  ],
+  "textured_plate_temp": ["45"],
+  "textured_plate_temp_initial_layer": ["45"],
+  "bed_type": ["Hot Plate"],
   "filament_load_time": [
     "2"
   ],

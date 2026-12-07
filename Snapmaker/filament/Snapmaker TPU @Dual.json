@@ -52,12 +52,8 @@
   "during_print_exhaust_fan_speed": [
     "60"
   ],
-  "eng_plate_temp": [
-    "0"
-  ],
-  "eng_plate_temp_initial_layer": [
-    "0"
-  ],
+  "eng_plate_temp": ["0"],
+  "eng_plate_temp_initial_layer": ["0"],
   "fan_max_speed": [
     "70"
   ],
@@ -154,12 +150,8 @@
   "graphic_effect_plate_temp_initial_layer": [
     "0"
   ],
-  "hot_plate_temp": [
-    "0"
-  ],
-  "hot_plate_temp_initial_layer": [
-    "0"
-  ],
+  "hot_plate_temp": ["60"],
+  "hot_plate_temp_initial_layer": ["65"],
   "nozzle_temperature": [
     "225"
   ],
@@ -181,24 +173,14 @@
   "slow_down_layer_time": [
     "12"
   ],
-  "supertack_plate_temp": [
-    "0"
-  ],
-  "supertack_plate_temp_initial_layer": [
-    "0"
-  ],
+  "supertack_plate_temp": ["0"],
+  "supertack_plate_temp_initial_layer": ["0"],
   "temperature_vitrification": [
     "45"
   ],
-  "textured_plate_temp": [
-    "60"
-  ],
-  "textured_plate_temp_initial_layer": [
-    "65"
-  ],
-  "bed_type": [
-    "Textured PEI Plate"
-  ],
+  "textured_plate_temp": ["60"],
+  "textured_plate_temp_initial_layer": ["65"],
+  "bed_type": ["Hot Plate"],
   "filament_load_time": [
     "2"
   ],
