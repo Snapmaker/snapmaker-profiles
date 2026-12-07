@@ -7,31 +7,31 @@
   "extruder_clearance_height_to_rod": "32",
   "extruder_clearance_height_to_lid": "400",
   "machine_max_acceleration_x": [
-    "4000"
+    "2000"
   ],
   "machine_max_acceleration_y": [
-    "4000"
+    "2000"
   ],
   "machine_max_acceleration_z": [
     "500"
   ],
   "machine_max_acceleration_travel": [
-    "4000"
+    "2000"
   ],
   "machine_max_acceleration_extruding": [
-    "4000"
+    "2000"
   ],
   "machine_max_acceleration_retracting": [
-    "2000"
+    "500"
   ],
   "machine_max_acceleration_e": [
     "500"
   ],
   "machine_max_speed_x": [
-    "300"
+    "200"
   ],
   "machine_max_speed_y": [
-    "300"
+    "200"
   ],
   "machine_max_speed_z": [
     "40"
