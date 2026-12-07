@@ -52,7 +52,9 @@
   "during_print_exhaust_fan_speed": [
     "60"
   ],
-  "enable_pressure_advance": ["0"],
+  "enable_pressure_advance": [
+    "0"
+  ],
   "eng_plate_temp": [
     "0"
   ],
@@ -147,10 +149,10 @@
     "0"
   ],
   "hot_plate_temp": [
-    "65"
+    "0"
   ],
   "hot_plate_temp_initial_layer": [
-    "65"
+    "0"
   ],
   "nozzle_temperature": [
     "230"
@@ -167,7 +169,9 @@
   "pellet_flow_coefficient": [
     "0.4157"
   ],
-  "pressure_advance": ["0"],
+  "pressure_advance": [
+    "0"
+  ],
   "required_nozzle_HRC": [
     "3"
   ],
@@ -178,22 +182,22 @@
     "15"
   ],
   "supertack_plate_temp": [
-    "35"
+    "0"
   ],
   "supertack_plate_temp_initial_layer": [
-    "35"
+    "0"
   ],
   "temperature_vitrification": [
     "65"
   ],
   "textured_plate_temp": [
-    "0"
+    "65"
   ],
   "textured_plate_temp_initial_layer": [
-    "0"
+    "65"
   ],
   "bed_type": [
-    "Hot Plate"
+    "Textured PEI Plate"
   ],
   "filament_load_time": [
     "2"

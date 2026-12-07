@@ -70,7 +70,9 @@
   "enable_overhang_bridge_fan": [
     "1"
   ],
-  "enable_pressure_advance": ["0"],
+  "enable_pressure_advance": [
+    "0"
+  ],
   "eng_plate_temp": [
     "0"
   ],
@@ -246,10 +248,10 @@
     "0"
   ],
   "hot_plate_temp": [
-    "65"
+    "0"
   ],
   "hot_plate_temp_initial_layer": [
-    "70"
+    "0"
   ],
   "idle_temperature": [
     "0"
@@ -281,7 +283,9 @@
   "pellet_flow_coefficient": [
     "0.4157"
   ],
-  "pressure_advance": ["0"],
+  "pressure_advance": [
+    "0"
+  ],
   "reduce_fan_stop_start_freq": [
     "1"
   ],
@@ -298,10 +302,10 @@
     "15"
   ],
   "supertack_plate_temp": [
-    "35"
+    "0"
   ],
   "supertack_plate_temp_initial_layer": [
-    "35"
+    "0"
   ],
   "support_material_interface_fan_speed": [
     "-1"
@@ -316,14 +320,14 @@
     "40"
   ],
   "textured_plate_temp": [
-    "0"
+    "65"
   ],
   "textured_plate_temp_initial_layer": [
-    "0"
+    "70"
   ],
   "version": "0.0.0.0",
   "bed_type": [
-    "Hot Plate"
+    "Textured PEI Plate"
   ],
   "filament_load_time": [
     "0"

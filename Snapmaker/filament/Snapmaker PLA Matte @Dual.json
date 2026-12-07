@@ -49,7 +49,9 @@
   "filament_retraction_length": [
     "1.5"
   ],
-  "pressure_advance": ["0"],
+  "pressure_advance": [
+    "0"
+  ],
   "additional_cooling_fan_speed": [
     "70"
   ],
@@ -65,7 +67,9 @@
   "during_print_exhaust_fan_speed": [
     "60"
   ],
-  "enable_pressure_advance": ["0"],
+  "enable_pressure_advance": [
+    "0"
+  ],
   "eng_plate_temp": [
     "0"
   ],
@@ -160,10 +164,10 @@
     "0"
   ],
   "hot_plate_temp": [
-    "65"
+    "0"
   ],
   "hot_plate_temp_initial_layer": [
-    "70"
+    "0"
   ],
   "nozzle_temperature": [
     "215"
@@ -190,22 +194,22 @@
     "15"
   ],
   "supertack_plate_temp": [
-    "35"
+    "0"
   ],
   "supertack_plate_temp_initial_layer": [
-    "35"
+    "0"
   ],
   "temperature_vitrification": [
     "65"
   ],
   "textured_plate_temp": [
-    "0"
+    "65"
   ],
   "textured_plate_temp_initial_layer": [
-    "0"
+    "70"
   ],
   "bed_type": [
-    "Hot Plate"
+    "Textured PEI Plate"
   ],
   "filament_load_time": [
     "0"

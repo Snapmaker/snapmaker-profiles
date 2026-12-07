@@ -62,7 +62,9 @@
   "during_print_exhaust_fan_speed": [
     "60"
   ],
-  "enable_pressure_advance": ["0"],
+  "enable_pressure_advance": [
+    "0"
+  ],
   "eng_plate_temp": [
     "0"
   ],
@@ -133,10 +135,10 @@
     "Snapmaker"
   ],
   "hot_plate_temp": [
-    "110"
+    "0"
   ],
   "hot_plate_temp_initial_layer": [
-    "105"
+    "0"
   ],
   "nozzle_temperature_initial_layer": [
     "265"
@@ -144,15 +146,17 @@
   "pellet_flow_coefficient": [
     "0.4157"
   ],
-  "pressure_advance": ["0"],
-  "textured_plate_temp": [
+  "pressure_advance": [
     "0"
+  ],
+  "textured_plate_temp": [
+    "110"
   ],
   "textured_plate_temp_initial_layer": [
-    "0"
+    "105"
   ],
   "bed_type": [
-    "Hot Plate"
+    "Textured PEI Plate"
   ],
   "filament_load_time": [
     "2"

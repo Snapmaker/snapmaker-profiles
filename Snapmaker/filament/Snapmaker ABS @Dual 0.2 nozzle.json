@@ -1,5 +1,16 @@
 {
-  "enable_pressure_advance": ["0"],
+  "bed_type": [
+    "Textured PEI Plate"
+  ],
+  "textured_plate_temp_initial_layer": [
+    "90"
+  ],
+  "textured_plate_temp": [
+    "90"
+  ],
+  "enable_pressure_advance": [
+    "0"
+  ],
   "type": "filament",
   "from": "system",
   "instantiation": "true",
@@ -18,10 +29,10 @@
     "Snapmaker Artisan (0.2 nozzle)"
   ],
   "hot_plate_temp": [
-    "90"
+    "0"
   ],
   "hot_plate_temp_initial_layer": [
-    "90"
+    "0"
   ],
   "overhang_fan_speed": [
     "80"
@@ -62,7 +73,9 @@
   "fan_max_speed": [
     "80"
   ],
-  "pressure_advance": ["0"],
+  "pressure_advance": [
+    "0"
+  ],
   "filament_flow_support": [
     "standard"
   ],
