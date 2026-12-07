@@ -1,0 +1,21 @@
+{
+  "name": "Snapmaker Artisan RELOADED (0.4 nozzle)",
+  "setting_id": "940107",
+  "type": "machine",
+  "from": "system",
+  "instantiation": "true",
+  "inherits": "fdm_a400_reload",
+  "printer_model": "Snapmaker Artisan RELOADED",
+  "default_print_profile": "0.16 Optimal @Snapmaker Artisan RELOADED (0.4 nozzle)",
+  "printer_variant": "0.4",
+  "max_layer_height": [
+    "0.28"
+  ],
+  "min_layer_height": [
+    "0.08"
+  ],
+  "nozzle_diameter": [
+    "0.4",
+    "0.4"
+  ]
+}

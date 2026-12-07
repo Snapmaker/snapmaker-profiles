@@ -13,6 +13,10 @@
       "sub_path": "machine/Snapmaker Artisan.json"
     },
     {
+      "name": "Snapmaker Artisan RELOADED",
+      "sub_path": "machine/Snapmaker Artisan RELOADED.json"
+    },
+    {
       "name": "Snapmaker J1",
       "sub_path": "machine/Snapmaker J1.json"
     },
