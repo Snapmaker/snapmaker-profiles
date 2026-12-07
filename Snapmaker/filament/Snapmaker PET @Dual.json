@@ -34,9 +34,7 @@
     "Snapmaker Artisan (0.6 nozzle)",
     "Snapmaker Artisan (0.8 nozzle)"
   ],
-  "enable_pressure_advance": [
-    "1"
-  ],
+  "enable_pressure_advance": ["0"],
   "fan_max_speed": [
     "50"
   ],

@@ -1,4 +1,5 @@
 {
+  "enable_pressure_advance": ["0"],
   "type": "filament",
   "from": "system",
   "instantiation": "true",
@@ -67,9 +68,7 @@
   "pellet_flow_coefficient": [
     "0.4157"
   ],
-  "pressure_advance": [
-    "0.02"
-  ],
+  "pressure_advance": ["0"],
   "filament_load_time": [
     "2"
   ],

@@ -49,9 +49,7 @@
   "filament_retraction_length": [
     "1.5"
   ],
-  "pressure_advance": [
-    "0.055"
-  ],
+  "pressure_advance": ["0"],
   "additional_cooling_fan_speed": [
     "70"
   ],
@@ -67,9 +65,7 @@
   "during_print_exhaust_fan_speed": [
     "60"
   ],
-  "enable_pressure_advance": [
-    "1"
-  ],
+  "enable_pressure_advance": ["0"],
   "eng_plate_temp": [
     "0"
   ],

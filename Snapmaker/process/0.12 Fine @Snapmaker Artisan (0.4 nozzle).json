@@ -9,6 +9,7 @@
     "Snapmaker Artisan (0.4 nozzle)"
   ],
   "layer_height": "0.12",
+  "initial_layer_line_width": "0.42",
   "bottom_shell_layers": "5",
   "bottom_color_penetration_layers": "3",
   "elefant_foot_compensation": "0.15",

@@ -32,9 +32,7 @@
   "during_print_exhaust_fan_speed": [
     "60"
   ],
-  "enable_pressure_advance": [
-    "1"
-  ],
+  "enable_pressure_advance": ["0"],
   "eng_plate_temp": [
     "0"
   ],
@@ -152,9 +150,7 @@
   "pellet_flow_coefficient": [
     "0.4157"
   ],
-  "pressure_advance": [
-    "0.02"
-  ],
+  "pressure_advance": ["0"],
   "slow_down_for_layer_cooling": [
     "1"
   ],

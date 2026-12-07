@@ -37,9 +37,7 @@
   "during_print_exhaust_fan_speed": [
     "60"
   ],
-  "enable_pressure_advance": [
-    "1"
-  ],
+  "enable_pressure_advance": ["0"],
   "filament_cooling_final_speed": [
     "60"
   ],

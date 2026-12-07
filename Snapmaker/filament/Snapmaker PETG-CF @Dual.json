@@ -1,4 +1,5 @@
 {
+  "enable_pressure_advance": ["0"],
   "type": "filament",
   "from": "system",
   "instantiation": "true",
@@ -142,9 +143,7 @@
   "pellet_flow_coefficient": [
     "0.4157"
   ],
-  "pressure_advance": [
-    "0.03"
-  ],
+  "pressure_advance": ["0"],
   "supertack_plate_temp": [
     "35"
   ],

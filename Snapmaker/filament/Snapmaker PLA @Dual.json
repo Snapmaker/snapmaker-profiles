@@ -39,9 +39,13 @@
     "Snapmaker A350 Dual QSKit (0.6 nozzle)",
     "Snapmaker A350 Dual QSKit (0.8 nozzle)",
     "Snapmaker Artisan (0.2 nozzle)",
+        "Snapmaker Artisan RELOADED (0.2 nozzle)",
     "Snapmaker Artisan (0.4 nozzle)",
+        "Snapmaker Artisan RELOADED (0.4 nozzle)",
     "Snapmaker Artisan (0.6 nozzle)",
-    "Snapmaker Artisan (0.8 nozzle)"
+        "Snapmaker Artisan RELOADED (0.6 nozzle)",
+    "Snapmaker Artisan (0.8 nozzle)",
+        "Snapmaker Artisan RELOADED (0.8 nozzle)"
   ],
   "filament_type": [
     "PLA"
@@ -97,9 +101,7 @@
   "enable_overhang_bridge_fan": [
     "1"
   ],
-  "enable_pressure_advance": [
-    "1"
-  ],
+  "enable_pressure_advance": ["0"],
   "eng_plate_temp": [
     "0"
   ],
@@ -139,9 +141,7 @@
   "filament_end_gcode": [
     ""
   ],
-  "filament_flow_ratio": [
-    "0.98"
-  ],
+  "filament_flow_ratio": ["0.92"],
   "filament_flow_support": [
     "standard"
   ],
@@ -310,9 +310,7 @@
   "pellet_flow_coefficient": [
     "0.4157"
   ],
-  "pressure_advance": [
-    "0.02"
-  ],
+  "pressure_advance": ["0"],
   "reduce_fan_stop_start_freq": [
     "1"
   ],

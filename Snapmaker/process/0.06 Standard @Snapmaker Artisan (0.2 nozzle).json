@@ -10,7 +10,7 @@
   "bottom_shell_layers": "4",
   "bottom_color_penetration_layers": "3",
   "bridge_flow": "1",
-  "initial_layer_line_width": "0.25",
+  "initial_layer_line_width": "0.22",
   "initial_layer_print_height": "0.1",
   "inner_wall_line_width": "0.22",
   "internal_solid_infill_line_width": "0.22",
