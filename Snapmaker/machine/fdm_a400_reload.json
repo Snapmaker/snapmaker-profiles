@@ -1,10 +1,13 @@
 {
+  "nozzle_height": ["2.5"],
+  "extruder_clearance_dist_to_rod": ["115"],
+  "extruder_clearance_radius": ["68"],
   "type": "machine",
   "from": "system",
   "instantiation": "false",
   "name": "fdm_a400_reload",
   "inherits": "fdm_linear2_dual",
-  "extruder_clearance_height_to_rod": "32",
+  "extruder_clearance_height_to_rod": "30",
   "extruder_clearance_height_to_lid": "400",
   "machine_max_acceleration_x": [
     "2000"
