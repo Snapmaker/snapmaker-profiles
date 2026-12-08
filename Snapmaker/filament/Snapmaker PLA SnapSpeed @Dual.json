@@ -165,12 +165,8 @@
   "required_nozzle_HRC": [
     "0"
   ],
-  "slow_down_layer_time": [
-    "16"
-  ],
-  "slow_down_min_speed": [
-    "10"
-  ],
+  "slow_down_layer_time": ["8"],
+  "slow_down_min_speed": ["15"],
   "temperature_vitrification": [
     "100"
   ],
