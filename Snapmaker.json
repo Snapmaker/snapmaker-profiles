@@ -1,6 +1,6 @@
 {
   "name": "Snapmaker",
-  "version": "02.03.09.16",
+  "version": "02.03.09.17",
   "force_update": "0",
   "description": "Snapmaker configurations",
   "machine_model_list": [
@@ -533,6 +533,26 @@
       "sub_path": "filament/fdm_filament_common.json"
     },
     {
+      "name": "fdm_filament_tpu_category",
+      "sub_path": "filament/fdm_filament_tpu_category.json"
+    },
+    {
+      "name": "Generic TPU 90A @U1 base",
+      "sub_path": "filament/Generic TPU 90A @U1 base.json"
+    },
+    {
+      "name": "Generic TPU 90A @U1 0.4 nozzle",
+      "sub_path": "filament/Generic TPU 90A @U1 0.4 nozzle.json"
+    },
+    {
+      "name": "Generic TPU 90A @U1 0.6 nozzle",
+      "sub_path": "filament/Generic TPU 90A @U1 0.6 nozzle.json"
+    },
+    {
+      "name": "Generic TPU 90A @U1 0.8 nozzle",
+      "sub_path": "filament/Generic TPU 90A @U1 0.8 nozzle.json"
+    },
+    {
       "name": "fdm_filament_paht_cf_category",
       "sub_path": "filament/fdm_filament_paht_cf_category.json"
     },
@@ -543,6 +563,14 @@
     {
       "name": "Snapmaker PAHT-CF @U1 0.4 nozzle",
       "sub_path": "filament/Snapmaker PAHT-CF @U1 0.4 nozzle.json"
+    },
+    {
+      "name": "Snapmaker PAHT-CF @U1 0.6 nozzle",
+      "sub_path": "filament/Snapmaker PAHT-CF @U1 0.6 nozzle.json"
+    },
+    {
+      "name": "Snapmaker PAHT-CF @U1 0.8 nozzle",
+      "sub_path": "filament/Snapmaker PAHT-CF @U1 0.8 nozzle.json"
     },
     {
       "name": "fdm_filament_nylon_category",

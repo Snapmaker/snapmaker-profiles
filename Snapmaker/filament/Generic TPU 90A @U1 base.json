@@ -1,0 +1,10 @@
+{
+  "filament_type": ["TPU"],
+  "filament_vendor": ["Generic"],
+  "from": "System",
+  "instantiation": "false",
+  "type": "filament",
+  "filament_id": "1",
+  "name": "Generic TPU 90A @U1 base",
+  "inherits": "fdm_filament_tpu_category"
+}
