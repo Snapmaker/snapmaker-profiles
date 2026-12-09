@@ -35,7 +35,7 @@
   "textured_plate_temp": ["65"],
   "textured_plate_temp_initial_layer": ["65"],
   "filament_deretraction_speed": ["nil","0"],
-  "filament_max_volumetric_speed": ["5", "2"],
+  "filament_max_volumetric_speed": ["2","2"],
   "filament_retract_before_wipe": ["nil"],
   "filament_retract_lift_below": ["nil"],
   "filament_retraction_minimum_travel": ["nil"],

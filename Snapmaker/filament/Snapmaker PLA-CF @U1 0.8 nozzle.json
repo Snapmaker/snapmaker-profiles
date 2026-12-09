@@ -32,9 +32,7 @@
   "filament_retract_length_toolchange": [
     "10"
   ],
-  "filament_retraction_length": [
-    "3"
-  ],
+  "filament_retraction_length": ["1.5"],
   "filament_z_hop": [
     "nil"
   ],
