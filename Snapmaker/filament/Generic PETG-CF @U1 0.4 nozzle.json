@@ -92,9 +92,7 @@
     "filament_flow_ratio": [
         "0.95"
     ],
-    "filament_flow_support": [
-        "standard"
-    ],
+    "filament_flow_support": ["standard","high_flow"],
     "filament_loading_speed": [
         "28"
     ],

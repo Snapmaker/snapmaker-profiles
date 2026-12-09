@@ -81,9 +81,7 @@
     "filament_flow_ratio": [
         "0.95"
     ],
-    "filament_flow_support": [
-        "standard"
-    ],
+    "filament_flow_support": ["standard","high_flow"],
     "filament_loading_speed": [
         "28"
     ],
@@ -99,9 +97,7 @@
     "filament_retract_when_changing_layer": [
         "nil"
     ],
-    "filament_retraction_length": [
-        "nil"
-    ],
+    "filament_retraction_length": ["nil","0.8"],
     "filament_retraction_speed": [
         "nil"
     ],
@@ -266,9 +262,7 @@
     "filament_wipe_distance": [
         "nil"
     ],
-    "filament_z_hop_types": [
-        "nil"
-    ],
+    "filament_z_hop_types": ["nil","Slope Lift"],
     "full_fan_speed_layer": [
         "0"
     ],
