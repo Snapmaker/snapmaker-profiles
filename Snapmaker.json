@@ -1,6 +1,6 @@
 {
   "name": "Snapmaker",
-  "version": "02.03.09.19",
+  "version": "02.03.09.20",
   "force_update": "0",
   "description": "Snapmaker configurations",
   "machine_model_list": [
@@ -531,6 +531,46 @@
     {
       "name": "fdm_filament_common",
       "sub_path": "filament/fdm_filament_common.json"
+    },
+    {
+      "name": "fdm_filament_hips_category",
+      "sub_path": "filament/fdm_filament_hips_category.json"
+    },
+    {
+      "name": "Generic HIPS @U1 base",
+      "sub_path": "filament/Generic HIPS @U1 base.json"
+    },
+    {
+      "name": "Generic HIPS @U1 0.8 nozzle",
+      "sub_path": "filament/Generic HIPS @U1 0.8 nozzle.json"
+    },
+    {
+      "name": "Generic HIPS @U1 0.6 nozzle",
+      "sub_path": "filament/Generic HIPS @U1 0.6 nozzle.json"
+    },
+    {
+      "name": "Generic HIPS @U1 0.4 nozzle",
+      "sub_path": "filament/Generic HIPS @U1 0.4 nozzle.json"
+    },
+    {
+      "name": "fdm_filament_eva_category",
+      "sub_path": "filament/fdm_filament_eva_category.json"
+    },
+    {
+      "name": "Generic EVA @U1 base",
+      "sub_path": "filament/Generic EVA @U1 base.json"
+    },
+    {
+      "name": "Generic EVA @U1 0.8 nozzle",
+      "sub_path": "filament/Generic EVA @U1 0.8 nozzle.json"
+    },
+    {
+      "name": "Generic EVA @U1 0.6 nozzle",
+      "sub_path": "filament/Generic EVA @U1 0.6 nozzle.json"
+    },
+    {
+      "name": "Generic EVA @U1 0.4 nozzle",
+      "sub_path": "filament/Generic EVA @U1 0.4 nozzle.json"
     },
     {
       "name": "fdm_filament_tpu_category",
