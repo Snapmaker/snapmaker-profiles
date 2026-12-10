@@ -2157,6 +2157,18 @@
       "sub_path": "filament/Snapmaker TPU @U1 0.6 nozzle.json"
     },
     {
+      "name": "fdm_filament_support_pa_pet_category",
+      "sub_path": "filament/fdm_filament_support_pa_pet_category.json"
+    },
+    {
+      "name": "Generic Support for ABS",
+      "sub_path": "filament/Generic Support for ABS.json"
+    },
+    {
+      "name": "Generic Support For PA PET",
+      "sub_path": "filament/Generic Support For PA PET.json"
+    },
+    {
       "name": "Snapmaker TPU @U1 0.8 nozzle",
       "sub_path": "filament/Snapmaker TPU @U1 0.8 nozzle.json"
     }
