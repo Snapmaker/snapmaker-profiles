@@ -6,7 +6,8 @@
     "setting_id": "GFSL991",
     "inherits": "Generic PLA @U1 base",
     "compatible_printers": [
-        "Snapmaker U1 (0.4 nozzle)"
+        "Snapmaker U1 (0.4 nozzle)",
+        "Snapmaker Artisan RELOADED (0.4 nozzle)"
     ],
     "filament_start_gcode": [
         ""

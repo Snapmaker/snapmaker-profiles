@@ -75,5 +75,6 @@
   "retract_length_toolchange": ["5", "5"],
   "default_filament_profile": [
     "Snapmaker PETG @Artisan 0.4 nozzle"
-  ]
+  ],
+  "host_type": "artisan"
 }

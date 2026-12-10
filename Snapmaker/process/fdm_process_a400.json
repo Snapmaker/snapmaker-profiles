@@ -15,6 +15,9 @@
   "initial_layer_acceleration": "500",
   "outer_wall_acceleration": "1000",
 
+  "wipe_tower_wall_type": "rib",
+  "wipe_tower_x": ["170"],
+  "wipe_tower_y": ["10"],
   "ooze_prevention": "1",
   "standby_temperature_delta": "-60",
   "preheat_time": "60",

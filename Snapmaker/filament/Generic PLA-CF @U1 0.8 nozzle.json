@@ -6,7 +6,8 @@
     "setting_id": "GFSL98",
     "inherits": "Generic PLA-CF @U1 base",
     "compatible_printers": [
-        "Snapmaker U1 (0.8 nozzle)"
+        "Snapmaker U1 (0.8 nozzle)",
+        "Snapmaker Artisan RELOADED (0.8 nozzle)"
     ],
     "activate_air_filtration": [
         "0"
