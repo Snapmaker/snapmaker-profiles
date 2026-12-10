@@ -20,7 +20,7 @@
   "hot_plate_temp_initial_layer": ["65"],
   "graphic_effect_plate_temp": ["65"],
   "graphic_effect_plate_temp_initial_layer": ["65"],
-  "filament_type": ["PLA"],
+  "filament_type": ["PLA-Aero"],
   "activate_air_filtration": ["0"],
   "activate_chamber_temp_control": ["0"],
   "adaptive_pressure_advance": ["0"],
