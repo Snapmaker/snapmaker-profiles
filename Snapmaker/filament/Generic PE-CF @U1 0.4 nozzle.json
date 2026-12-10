@@ -116,7 +116,7 @@
   "filament_start_gcode": [""],
   "filament_toolchange_delay": ["0"],
   "filament_tower_ironing_area": ["4"],
-  "filament_type": ["PLA"],
+  "filament_type": ["PE-CF"],
   "filament_unloading_speed": ["90"],
   "filament_unloading_speed_start": ["100"],
   "filament_velocity_adaptation_factor": ["1"],
