@@ -3,19 +3,14 @@
   "sections": {
     "high_flow": {
       "not_recommended_filaments": ["PLA Wood"],
-      "unavailable_filaments": ["TPU", "PEBA 90A"]
+      "unavailable_filaments": ["TPU","PEBA 90A"]
     },
     "filament_order": {
-      "Snapmaker": [
-          "PLA SnapSpeed",
-          "PLA Matte",
-          "PETG HF",
-          "PLA Full Spectrum",
-          "TPU 95A HF",
-          "PEBA 90A",
-          "ABS",
-          "ASA"
-      ]
+      "Snapmaker": ["PLA SnapSpeed","PLA Matte","PETG HF","PLA Full Spectrum","TPU 95A HF","PEBA 90A","ABS","ASA"]
+    },
+    "support_filament": {
+      "default_recommendations": ["support_top_z_distance=0","support_interface_pattern=rectilinear_interlaced","support_interface_spacing=0","independent_support_layer_height=false","support_bottom_z_distance=0","support_bottom_interface_spacing=0"],
+      "support_pla_recommendations": ["support_interface_top_layers=4","support_object_xy_distance=0.3"]
     }
   }
 }

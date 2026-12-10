@@ -78,9 +78,7 @@
     "filament_flow_ratio": [
         "1"
     ],
-    "filament_flow_support": [
-        "standard"
-    ],
+    "filament_flow_support": ["standard","high_flow"],
     "filament_loading_speed": [
         "28"
     ],
@@ -93,9 +91,7 @@
     "filament_notes": [
         ""
     ],
-    "filament_retraction_length": [
-        "nil"
-    ],
+    "filament_retraction_length": ["nil","1"],
     "filament_retraction_minimum_travel": [
         "nil"
     ],
@@ -114,12 +110,8 @@
     "hot_plate_temp_initial_layer": [
         "100"
     ],
-    "nozzle_temperature": [
-        "290"
-    ],
-    "nozzle_temperature_initial_layer": [
-        "290"
-    ],
+    "nozzle_temperature": ["290","280"],
+    "nozzle_temperature_initial_layer": ["290","280"],
     "nozzle_temperature_range_high": [
         "300"
     ],
@@ -150,5 +142,6 @@
     "chamber_temperatures": [
         "0"
     ],
-    "renamed_from": "Generic PA-CF"
+    "renamed_from": "Generic PA-CF",
+    "filament_z_hop_types": ["nil","Slope Lift"]
 }

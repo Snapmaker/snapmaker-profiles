@@ -1,0 +1,10 @@
+{
+  "filament_type": ["PE"],
+  "filament_vendor": ["Generic"],
+  "from": "System",
+  "instantiation": "false",
+  "type": "filament",
+  "filament_id": "1",
+  "name": "Generic PE @U1 base",
+  "inherits": "fdm_filament_pe_category"
+}

@@ -1,6 +1,6 @@
 {
   "name": "Snapmaker",
-  "version": "02.03.09.00",
+  "version": "02.03.10.00",
   "force_update": "0",
   "description": "Snapmaker configurations",
   "machine_model_list": [
@@ -533,6 +533,146 @@
       "sub_path": "filament/fdm_filament_common.json"
     },
     {
+      "name": "fdm_filament_pha_category",
+      "sub_path": "filament/fdm_filament_pha_category.json"
+    },
+    {
+      "name": "Generic PHA @U1 base",
+      "sub_path": "filament/Generic PHA @U1 base.json"
+    },
+    {
+      "name": "Generic PHA @U1 0.4 nozzle",
+      "sub_path": "filament/Generic PHA @U1 0.4 nozzle.json"
+    },
+    {
+      "name": "Generic PHA @U1 0.6 nozzle",
+      "sub_path": "filament/Generic PHA @U1 0.6 nozzle.json"
+    },
+    {
+      "name": "Generic PHA @U1 0.8 nozzle",
+      "sub_path": "filament/Generic PHA @U1 0.8 nozzle.json"
+    },
+    {
+      "name": "fdm_filament_pe_cf_category",
+      "sub_path": "filament/fdm_filament_pe_cf_category.json"
+    },
+    {
+      "name": "Generic PE-CF @U1 base",
+      "sub_path": "filament/Generic PE-CF @U1 base.json"
+    },
+    {
+      "name": "Generic PE-CF @U1 0.4 nozzle",
+      "sub_path": "filament/Generic PE-CF @U1 0.4 nozzle.json"
+    },
+    {
+      "name": "Generic PE-CF @U1 0.6 nozzle",
+      "sub_path": "filament/Generic PE-CF @U1 0.6 nozzle.json"
+    },
+    {
+      "name": "Generic PE-CF @U1 0.8 nozzle",
+      "sub_path": "filament/Generic PE-CF @U1 0.8 nozzle.json"
+    },
+    {
+      "name": "fdm_filament_pe_category",
+      "sub_path": "filament/fdm_filament_pe_category.json"
+    },
+    {
+      "name": "Generic PE @U1 base",
+      "sub_path": "filament/Generic PE @U1 base.json"
+    },
+    {
+      "name": "Generic PE @U1 0.4 nozzle",
+      "sub_path": "filament/Generic PE @U1 0.4 nozzle.json"
+    },
+    {
+      "name": "Generic PE @U1 0.6 nozzle",
+      "sub_path": "filament/Generic PE @U1 0.6 nozzle.json"
+    },
+    {
+      "name": "Generic PE @U1 0.8 nozzle",
+      "sub_path": "filament/Generic PE @U1 0.8 nozzle.json"
+    },
+    {
+      "name": "fdm_filament_hips_category",
+      "sub_path": "filament/fdm_filament_hips_category.json"
+    },
+    {
+      "name": "Generic HIPS @U1 base",
+      "sub_path": "filament/Generic HIPS @U1 base.json"
+    },
+    {
+      "name": "Generic HIPS @U1 0.8 nozzle",
+      "sub_path": "filament/Generic HIPS @U1 0.8 nozzle.json"
+    },
+    {
+      "name": "Generic HIPS @U1 0.6 nozzle",
+      "sub_path": "filament/Generic HIPS @U1 0.6 nozzle.json"
+    },
+    {
+      "name": "Generic HIPS @U1 0.4 nozzle",
+      "sub_path": "filament/Generic HIPS @U1 0.4 nozzle.json"
+    },
+    {
+      "name": "fdm_filament_eva_category",
+      "sub_path": "filament/fdm_filament_eva_category.json"
+    },
+    {
+      "name": "Generic EVA @U1 base",
+      "sub_path": "filament/Generic EVA @U1 base.json"
+    },
+    {
+      "name": "Generic EVA @U1 0.8 nozzle",
+      "sub_path": "filament/Generic EVA @U1 0.8 nozzle.json"
+    },
+    {
+      "name": "Generic EVA @U1 0.6 nozzle",
+      "sub_path": "filament/Generic EVA @U1 0.6 nozzle.json"
+    },
+    {
+      "name": "Generic EVA @U1 0.4 nozzle",
+      "sub_path": "filament/Generic EVA @U1 0.4 nozzle.json"
+    },
+    {
+      "name": "fdm_filament_tpu_category",
+      "sub_path": "filament/fdm_filament_tpu_category.json"
+    },
+    {
+      "name": "Generic TPU 90A @U1 base",
+      "sub_path": "filament/Generic TPU 90A @U1 base.json"
+    },
+    {
+      "name": "Generic TPU 90A @U1 0.4 nozzle",
+      "sub_path": "filament/Generic TPU 90A @U1 0.4 nozzle.json"
+    },
+    {
+      "name": "Generic TPU 90A @U1 0.6 nozzle",
+      "sub_path": "filament/Generic TPU 90A @U1 0.6 nozzle.json"
+    },
+    {
+      "name": "Generic TPU 90A @U1 0.8 nozzle",
+      "sub_path": "filament/Generic TPU 90A @U1 0.8 nozzle.json"
+    },
+    {
+      "name": "fdm_filament_paht_cf_category",
+      "sub_path": "filament/fdm_filament_paht_cf_category.json"
+    },
+    {
+      "name": "Snapmaker PAHT-CF @U1 base",
+      "sub_path": "filament/Snapmaker PAHT-CF @U1 base.json"
+    },
+    {
+      "name": "Snapmaker PAHT-CF @U1 0.4 nozzle",
+      "sub_path": "filament/Snapmaker PAHT-CF @U1 0.4 nozzle.json"
+    },
+    {
+      "name": "Snapmaker PAHT-CF @U1 0.6 nozzle",
+      "sub_path": "filament/Snapmaker PAHT-CF @U1 0.6 nozzle.json"
+    },
+    {
+      "name": "Snapmaker PAHT-CF @U1 0.8 nozzle",
+      "sub_path": "filament/Snapmaker PAHT-CF @U1 0.8 nozzle.json"
+    },
+    {
       "name": "fdm_filament_nylon_category",
       "sub_path": "filament/fdm_filament_nylon_category.json"
     },
@@ -759,6 +899,22 @@
     {
       "name": "fdm_filament_pla_category",
       "sub_path": "filament/fdm_filament_pla_category.json"
+    },
+    {
+      "name": "Snapmaker PLA Aero @U1 base",
+      "sub_path": "filament/Snapmaker PLA Aero @U1 base.json"
+    },
+    {
+      "name": "Snapmaker PLA Aero @U1 0.4 nozzle",
+      "sub_path": "filament/Snapmaker PLA Aero @U1 0.4 nozzle.json"
+    },
+    {
+      "name": "Snapmaker PLA Aero @U1 0.6 nozzle",
+      "sub_path": "filament/Snapmaker PLA Aero @U1 0.6 nozzle.json"
+    },
+    {
+      "name": "Snapmaker PLA Aero @U1 0.8 nozzle",
+      "sub_path": "filament/Snapmaker PLA Aero @U1 0.8 nozzle.json"
     },
     {
       "name": "Snapmaker PLA Marble @U1 base",

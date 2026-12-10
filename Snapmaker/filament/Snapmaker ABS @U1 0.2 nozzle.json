@@ -20,9 +20,7 @@
   "during_print_exhaust_fan_speed": [
     "70"
   ],
-  "fan_max_speed": [
-    "80"
-  ],
+  "fan_max_speed": ["60"],
   "fan_min_speed": [
     "40"
   ],
@@ -122,11 +120,7 @@
   "slow_down_min_speed": [
     "20"
   ],
-  "supertack_plate_temp": [
-    "35"
-  ],
-  "supertack_plate_temp_initial_layer": [
-    "35"
-  ],
+  "supertack_plate_temp": ["0"],
+  "supertack_plate_temp_initial_layer": ["0"],
   "filament_is_high_temperature": ["1"]
 }

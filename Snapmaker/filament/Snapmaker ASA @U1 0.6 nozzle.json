@@ -20,9 +20,7 @@
   "fan_cooling_layer_time": [
     "35"
   ],
-  "fan_max_speed": [
-    "35"
-  ],
+  "fan_max_speed": ["25"],
   "fan_min_speed": [
     "25"
   ],
@@ -62,9 +60,7 @@
   "filament_retract_length_toolchange": [
     "10"
   ],
-  "filament_retraction_length": [
-    "1.5"
-  ],
+  "filament_retraction_length": ["1.2"],
   "filament_retraction_minimum_travel": [
     "1"
   ],
@@ -128,11 +124,7 @@
   "pellet_flow_coefficient": [
     "0.4157"
   ],
-  "supertack_plate_temp": [
-    "35"
-  ],
-  "supertack_plate_temp_initial_layer": [
-    "35"
-  ],
+  "supertack_plate_temp": ["0"],
+  "supertack_plate_temp_initial_layer": ["0"],
   "filament_is_high_temperature": ["1"]
 }

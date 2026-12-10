@@ -32,9 +32,7 @@
   "filament_retract_length_toolchange": [
     "10"
   ],
-  "filament_retraction_length": [
-    "3"
-  ],
+  "filament_retraction_length": ["1.5"],
   "filament_z_hop": [
     "nil"
   ],
@@ -80,12 +78,8 @@
   "pellet_flow_coefficient": [
     "0.4157"
   ],
-  "supertack_plate_temp": [
-    "35"
-  ],
-  "supertack_plate_temp_initial_layer": [
-    "35"
-  ],
+  "supertack_plate_temp": ["45"],
+  "supertack_plate_temp_initial_layer": ["45"],
   "graphic_effect_plate_temp": ["0"],
   "graphic_effect_plate_temp_initial_layer": ["0"]
 }

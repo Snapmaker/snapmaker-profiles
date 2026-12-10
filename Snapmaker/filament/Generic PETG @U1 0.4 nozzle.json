@@ -101,18 +101,14 @@
     "filament_flow_ratio": [
         "0.95"
     ],
-    "filament_flow_support": [
-        "standard"
-    ],
+    "filament_flow_support": ["standard","high_flow"],
     "filament_loading_speed": [
         "28"
     ],
     "filament_loading_speed_start": [
         "3"
     ],
-    "filament_retraction_length": [
-        "nil"
-    ],
+    "filament_retraction_length": ["nil","0.8"],
     "filament_retraction_minimum_travel": [
         "nil"
     ],
@@ -128,9 +124,7 @@
     "filament_unloading_speed_start": [
         "100"
     ],
-    "filament_z_hop_types": [
-        "nil"
-    ],
+    "filament_z_hop_types": ["nil","Slope Lift"],
     "nozzle_temperature": [
         "255"
     ],

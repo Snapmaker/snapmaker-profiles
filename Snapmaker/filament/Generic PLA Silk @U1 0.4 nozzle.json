@@ -8,9 +8,7 @@
     "filament_max_volumetric_speed": [
         "7.5"
     ],
-    "filament_retraction_length": [
-        "0.5"
-    ],
+    "filament_retraction_length": ["0.5","0.4"],
     "compatible_printers": [
         "Snapmaker U1 (0.4 nozzle)"
     ],
@@ -101,9 +99,7 @@
     "filament_flow_ratio": [
         "0.98"
     ],
-    "filament_flow_support": [
-        "standard"
-    ],
+    "filament_flow_support": ["standard","high_flow"],
     "filament_loading_speed": [
         "28"
     ],
@@ -131,9 +127,7 @@
     "filament_wipe": [
         "nil"
     ],
-    "filament_z_hop_types": [
-        "nil"
-    ],
+    "filament_z_hop_types": ["nil","Slope Lift"],
     "nozzle_temperature": [
         "220"
     ],

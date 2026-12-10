@@ -1,0 +1,10 @@
+{
+  "filament_type": ["HIPS"],
+  "filament_vendor": ["Generic"],
+  "from": "System",
+  "instantiation": "false",
+  "type": "filament",
+  "filament_id": "1",
+  "name": "Generic HIPS @U1 base",
+  "inherits": "fdm_filament_hips_category"
+}

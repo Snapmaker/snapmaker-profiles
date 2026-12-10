@@ -16,5 +16,6 @@
   ],
   "nozzle_diameter": [
     "0.6"
-  ]
+  ],
+  "machine_max_acceleration_z": ["500","200"]
 }

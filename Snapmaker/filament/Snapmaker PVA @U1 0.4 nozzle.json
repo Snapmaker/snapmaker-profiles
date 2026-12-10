@@ -83,7 +83,7 @@
   "nozzle_temperature_initial_layer": [
     "240"
   ],
-  "slow_down_layer_time": ["7"],
+  "slow_down_layer_time": ["10","7"],
   "textured_plate_temp": ["70"],
   "textured_plate_temp_initial_layer": ["70"],
   "filament_type": [
@@ -284,12 +284,8 @@
   "slow_down_min_speed": [
     "20"
   ],
-  "supertack_plate_temp": [
-    "35"
-  ],
-  "supertack_plate_temp_initial_layer": [
-    "35"
-  ],
+  "supertack_plate_temp": ["45"],
+  "supertack_plate_temp_initial_layer": ["45"],
   "support_material_interface_fan_speed": [
     "-1"
   ],
