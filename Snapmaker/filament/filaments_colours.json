@@ -597,6 +597,15 @@
 	    "filament_name": "Snapmaker PLA Full Spectrum @U1",
 	    "filament_type": "PLA Full Spectrum",
 	    "enabled": true,
+	    "bundles": [
+	      {
+	        "visible": false,
+	        "bundle_name": {
+	          "en": "White bundle"
+	        },
+	        "skus": ["34267", "34268", "34269", "34266"]
+	      }
+	    ],
 	    "filament_color": [
 	      {
 	        "sku": "34265",
@@ -612,8 +621,10 @@
 	      {
 	        "sku": "34266",
 	        "mode": 0,
-	        "TD": 6.5,
-	        "filament_color": ["#F5F4F2"],
+	        "TD": 9.3,
+	        "filament_color": ["#E2E5E0"],
+	        "full_spectrum_material_id": "cmyw:white",
+	        "legacy_filament_color": ["#F5F4F2"],
 	        "color_name": {
 	          "en": "Semi-Translucent White",
 	          "zh_CN": "半透白色"
@@ -622,9 +633,11 @@
 	      },
 	      {
 	        "sku": "34267",
-	        "TD": 5.5,
+	        "TD": 7.1,
 	        "mode": 0,
-	        "filament_color": ["#00C3FF"],
+	        "filament_color": ["#008FC0"],
+	        "full_spectrum_material_id": "cmyw:cyan",
+	        "legacy_filament_color": ["#00C3FF"],
 	        "color_name": {
 	          "en": "Semi-Translucent Cyan",
 	          "zh_CN": "半透青色"
@@ -633,9 +646,11 @@
 	      },
 	      {
 	        "sku": "34268",
-	        "TD": 5.5,
+	        "TD": 7.8,
 	        "mode": 0,
-	        "filament_color": ["#F54399"],
+	        "filament_color": ["#DA548F"],
+	        "full_spectrum_material_id": "cmyw:magenta",
+	        "legacy_filament_color": ["#F54399"],
 	        "color_name": {
 	          "en": "Semi-Translucent Magenta",
 	          "zh_CN": "半透品红"
@@ -644,9 +659,11 @@
 	      },
 	      {
 	        "sku": "34269",
-	        "TD": 9.5,
+	        "TD": 13.3,
 	        "mode": 0,
-	        "filament_color": ["#FAE727"],
+	        "filament_color": ["#D9B500"],
+	        "full_spectrum_material_id": "cmyw:yellow",
+	        "legacy_filament_color": ["#FAE727"],
 	        "color_name": {
 	          "en": "Semi-Translucent Yellow",
 	          "zh_CN": "半透黄色"
