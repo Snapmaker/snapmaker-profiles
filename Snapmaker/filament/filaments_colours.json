@@ -604,14 +604,65 @@
 	          "en": "White bundle"
 	        },
 	        "skus": ["34267", "34268", "34269", "34266"]
+	      },
+	      {
+	        "visible": false,
+	        "bundle_name": {
+	          "en": "Grey bundle"
+	        },
+	        "skus": ["34262", "34263", "34264", "34265"]
 	      }
 	    ],
 	    "filament_color": [
 	      {
-	        "sku": "34265",
-	        "TD": 8.8,
+	        "sku": "34262",
+	        "visible": false,
+	        "TD": 6.4,
 	        "mode": 0,
-	        "filament_color": ["#9199A4"],
+	        "filament_color": ["#008BB3"],
+	        "full_spectrum_material_id": "cmyg:cyan",
+	        "legacy_filament_color": ["#08ABFB"],
+	        "color_name": {
+	          "en": "Semi-Translucent Cyan",
+	          "zh_CN": "半透青色"
+	        },
+	        "enabled": true
+	      },
+	      {
+	        "sku": "34263",
+	        "visible": false,
+	        "TD": 5.0,
+	        "mode": 0,
+	        "filament_color": ["#AD4A76"],
+	        "full_spectrum_material_id": "cmyg:magenta",
+	        "legacy_filament_color": ["#D93B90"],
+	        "color_name": {
+	          "en": "Semi-Translucent Magenta",
+	          "zh_CN": "半透品红"
+	        },
+	        "enabled": true
+	      },
+	      {
+	        "sku": "34264",
+	        "visible": false,
+	        "TD": 9.7,
+	        "mode": 0,
+	        "filament_color": ["#EBBE00"],
+	        "full_spectrum_material_id": "cmyg:yellow",
+	        "legacy_filament_color": ["#F9ED3D"],
+	        "color_name": {
+	          "en": "Semi-Translucent Yellow",
+	          "zh_CN": "半透黄色"
+	        },
+	        "enabled": true
+	      },
+	      {
+	        "sku": "34265",
+	        "TD": 7.65,
+	        "mode": 0,
+	        "filament_color": ["#7B7F80"],
+	        "full_spectrum_material_id": "cmyg:gray",
+	        "legacy_filament_color": ["#9199A4"],
 	        "color_name": {
 	          "en": "Semi-Translucent Gray",
 	          "zh_CN": "半透灰色"
