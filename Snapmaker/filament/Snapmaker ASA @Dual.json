@@ -1,4 +1,6 @@
 {
+  "supertack_plate_temp_initial_layer": ["0"],
+  "supertack_plate_temp": ["0"],
   "type": "filament",
   "from": "system",
   "instantiation": "true",
@@ -31,8 +33,11 @@
     "Snapmaker A350 Dual QSKit (0.6 nozzle)",
     "Snapmaker A350 Dual QSKit (0.8 nozzle)",
     "Snapmaker Artisan (0.4 nozzle)",
+        "Snapmaker Artisan RELOADED (0.4 nozzle)",
     "Snapmaker Artisan (0.6 nozzle)",
-    "Snapmaker Artisan (0.8 nozzle)"
+        "Snapmaker Artisan RELOADED (0.6 nozzle)",
+    "Snapmaker Artisan (0.8 nozzle)",
+        "Snapmaker Artisan RELOADED (0.8 nozzle)"
   ],
   "close_fan_the_first_x_layers": [
     "4"
@@ -44,14 +49,10 @@
     "60"
   ],
   "enable_pressure_advance": [
-    "1"
-  ],
-  "eng_plate_temp": [
     "0"
   ],
-  "eng_plate_temp_initial_layer": [
-    "0"
-  ],
+  "eng_plate_temp": ["0"],
+  "eng_plate_temp_initial_layer": ["0"],
   "fan_cooling_layer_time": [
     "20"
   ],
@@ -127,12 +128,8 @@
   "filament_z_hop": [
     "0.7"
   ],
-  "hot_plate_temp": [
-    "110"
-  ],
-  "hot_plate_temp_initial_layer": [
-    "100"
-  ],
+  "hot_plate_temp": ["100"],
+  "hot_plate_temp_initial_layer": ["95"],
   "nozzle_temperature": [
     "255"
   ],
@@ -146,7 +143,7 @@
     "0.4157"
   ],
   "pressure_advance": [
-    "0.04"
+    "0"
   ],
   "slow_down_layer_time": [
     "5"
@@ -154,15 +151,9 @@
   "temperature_vitrification": [
     "182"
   ],
-  "textured_plate_temp": [
-    "0"
-  ],
-  "textured_plate_temp_initial_layer": [
-    "0"
-  ],
-  "bed_type": [
-    "Hot Plate"
-  ],
+  "textured_plate_temp": ["100"],
+  "textured_plate_temp_initial_layer": ["95"],
+  "bed_type": ["Hot Plate"],
   "filament_load_time": [
     "2"
   ],

@@ -7,6 +7,7 @@
   "name": "0.20 Standard @Snapmaker Artisan (0.4 nozzle)",
   "setting_id": "864558918",
   "inherits": "fdm_process_a400",
+  "initial_layer_line_width": "0.42",
   "compatible_printers": [
     "Snapmaker Artisan (0.4 nozzle)"
   ],

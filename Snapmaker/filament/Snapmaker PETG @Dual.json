@@ -1,4 +1,5 @@
-{
+{"nozzle_temperature_range_high": ["270"],
+  
   "type": "filament",
   "from": "system",
   "instantiation": "true",
@@ -23,7 +24,9 @@
     "Snapmaker A350 Dual QSKit (0.4 nozzle)",
     "Snapmaker A350 Dual QSKit (0.6 nozzle)",
     "Snapmaker Artisan (0.4 nozzle)",
-    "Snapmaker Artisan (0.6 nozzle)"
+        "Snapmaker Artisan RELOADED (0.4 nozzle)",
+    "Snapmaker Artisan (0.6 nozzle)",
+        "Snapmaker Artisan RELOADED (0.6 nozzle)"
   ],
   "close_fan_the_first_x_layers": [
     "2"
@@ -35,14 +38,10 @@
     "60"
   ],
   "enable_pressure_advance": [
-    "1"
-  ],
-  "eng_plate_temp": [
     "0"
   ],
-  "eng_plate_temp_initial_layer": [
-    "0"
-  ],
+  "eng_plate_temp": ["0"],
+  "eng_plate_temp_initial_layer": ["0"],
   "fan_max_speed": [
     "20"
   ],
@@ -130,21 +129,13 @@
   "filament_z_hop_types": [
     "Spiral Lift"
   ],
-  "hot_plate_temp": [
-    "75"
-  ],
-  "hot_plate_temp_initial_layer": [
-    "80"
-  ],
+  "hot_plate_temp": ["75"],
+  "hot_plate_temp_initial_layer": ["80"],
   "nozzle_temperature": [
     "230"
   ],
-  "nozzle_temperature_initial_layer": [
-    "250"
-  ],
-  "nozzle_temperature_range_low": [
-    "240"
-  ],
+  "nozzle_temperature_initial_layer": ["240"],
+  "nozzle_temperature_range_low": ["220"],
   "overhang_fan_speed": [
     "25"
   ],
@@ -155,7 +146,7 @@
     "0.4157"
   ],
   "pressure_advance": [
-    "0.03"
+    "0"
   ],
   "slow_down_layer_time": [
     "8"
@@ -163,24 +154,14 @@
   "slow_down_min_speed": [
     "20"
   ],
-  "supertack_plate_temp": [
-    "35"
-  ],
-  "supertack_plate_temp_initial_layer": [
-    "35"
-  ],
+  "supertack_plate_temp": ["0"],
+  "supertack_plate_temp_initial_layer": ["0"],
   "temperature_vitrification": [
     "178"
   ],
-  "textured_plate_temp": [
-    "0"
-  ],
-  "textured_plate_temp_initial_layer": [
-    "0"
-  ],
-  "bed_type": [
-    "Hot Plate"
-  ],
+  "textured_plate_temp": ["75"],
+  "textured_plate_temp_initial_layer": ["80"],
+  "bed_type": ["Hot Plate"],
   "filament_load_time": [
     "2"
   ],

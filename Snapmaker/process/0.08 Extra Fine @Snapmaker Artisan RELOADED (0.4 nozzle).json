@@ -1,0 +1,10 @@
+{
+  "name": "0.08 Extra Fine @Snapmaker Artisan RELOADED (0.4 nozzle)",
+  "type": "process",
+  "from": "system",
+  "instantiation": "true",
+  "inherits": "0.08 Extra Fine @Snapmaker Artisan (0.4 nozzle)",
+  "compatible_printers": [
+    "Snapmaker Artisan RELOADED (0.4 nozzle)"
+  ]
+}

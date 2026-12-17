@@ -21,7 +21,8 @@
         "100"
     ],
     "compatible_printers": [
-        "Snapmaker U1 (0.4 nozzle)"
+        "Snapmaker U1 (0.4 nozzle)",
+        "Snapmaker Artisan RELOADED (0.4 nozzle)"
     ],
     "filament_end_gcode": [
         ""

@@ -14,7 +14,8 @@
     "Snapmaker A350 Dual BKit (0.2 nozzle)",
     "Snapmaker A350 Dual QS+B Kit (0.2 nozzle)",
     "Snapmaker A350 Dual QSKit (0.2 nozzle)",
-    "Snapmaker Artisan (0.2 nozzle)"
+    "Snapmaker Artisan (0.2 nozzle)",
+        "Snapmaker Artisan RELOADED (0.2 nozzle)"
   ],
   "filament_max_volumetric_speed": [
     "1.4"
@@ -82,12 +83,8 @@
   "enable_pressure_advance": [
     "0"
   ],
-  "eng_plate_temp": [
-    "0"
-  ],
-  "eng_plate_temp_initial_layer": [
-    "0"
-  ],
+  "eng_plate_temp": ["0"],
+  "eng_plate_temp_initial_layer": ["0"],
   "fan_cooling_layer_time": [
     "100"
   ],
@@ -253,12 +250,8 @@
   "graphic_effect_plate_temp_initial_layer": [
     "0"
   ],
-  "hot_plate_temp": [
-    "65"
-  ],
-  "hot_plate_temp_initial_layer": [
-    "70"
-  ],
+  "hot_plate_temp": ["65"],
+  "hot_plate_temp_initial_layer": ["60"],
   "idle_temperature": [
     "0"
   ],
@@ -284,7 +277,7 @@
     "0.4157"
   ],
   "pressure_advance": [
-    "0.04"
+    "0"
   ],
   "reduce_fan_stop_start_freq": [
     "1"
@@ -301,12 +294,8 @@
   "slow_down_min_speed": [
     "20"
   ],
-  "supertack_plate_temp": [
-    "35"
-  ],
-  "supertack_plate_temp_initial_layer": [
-    "35"
-  ],
+  "supertack_plate_temp": ["0"],
+  "supertack_plate_temp_initial_layer": ["0"],
   "support_material_interface_fan_speed": [
     "-1"
   ],
@@ -319,16 +308,10 @@
   "textured_cool_plate_temp_initial_layer": [
     "40"
   ],
-  "textured_plate_temp": [
-    "0"
-  ],
-  "textured_plate_temp_initial_layer": [
-    "0"
-  ],
+  "textured_plate_temp": ["65"],
+  "textured_plate_temp_initial_layer": ["60"],
   "version": "0.0.0.0",
-  "bed_type": [
-    "Hot Plate"
-  ],
+  "bed_type": ["Hot Plate"],
   "filament_load_time": [
     "2"
   ],
