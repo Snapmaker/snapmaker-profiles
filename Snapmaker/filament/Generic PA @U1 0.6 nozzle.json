@@ -29,7 +29,7 @@
   "filament_vendor": ["Generic"],
   "filament_is_high_temperature": ["1"],
   "filament_type": ["PA"],
-  "activate_air_filtration": ["1"],
+  "activate_air_filtration": ["0"],
   "activate_chamber_temp_control": ["0"],
   "adaptive_pressure_advance": ["0"],
   "adaptive_pressure_advance_bridges": ["0"],
