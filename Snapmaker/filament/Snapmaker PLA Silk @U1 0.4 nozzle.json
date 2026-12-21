@@ -164,12 +164,8 @@
         "0.015",
         "0.015"
     ],
-    "graphic_effect_plate_temp": [
-        "65"
-    ],
-    "graphic_effect_plate_temp_initial_layer": [
-        "65"
-    ],
+    "graphic_effect_plate_temp": ["70"],
+    "graphic_effect_plate_temp_initial_layer": ["70"],
     "filament_flow_support": ["standard", "high_flow"],
     "supertack_plate_temp": ["45"],
     "supertack_plate_temp_initial_layer": ["45"],
