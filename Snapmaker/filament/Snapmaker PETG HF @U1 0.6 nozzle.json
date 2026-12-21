@@ -17,9 +17,7 @@
     "filament_multitool_ramming_flow": [
         "20"
     ],
-    "filament_retraction_length": [
-        "2.5"
-    ],
+    "filament_retraction_length": ["0.35"],
     "filament_wipe": [
         "1"
     ],
