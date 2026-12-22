@@ -462,12 +462,8 @@
     "supertack_plate_temp_initial_layer": [
         "60"
     ],
-    "textured_plate_temp": [
-        "70"
-    ],
-    "textured_plate_temp_initial_layer": [
-        "70"
-    ],
+    "textured_plate_temp": ["80"],
+    "textured_plate_temp_initial_layer": ["80"],
     "volumetric_speed_coefficients": [
         "0 0 0 0 0 0"
     ]
