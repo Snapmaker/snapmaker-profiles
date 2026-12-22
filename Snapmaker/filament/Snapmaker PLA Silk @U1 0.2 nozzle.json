@@ -39,5 +39,7 @@
     "supertack_plate_temp_initial_layer": ["45"],
     "filament_flow_support": [
         "standard"
-    ]
+    ],
+    "graphic_effect_plate_temp": ["70"],
+    "graphic_effect_plate_temp_initial_layer": ["70"]
 }
