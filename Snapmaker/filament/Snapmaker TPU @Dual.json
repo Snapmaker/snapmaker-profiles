@@ -1,4 +1,7 @@
 {
+  "enable_pressure_advance": [
+    "0"
+  ],
   "type": "filament",
   "from": "system",
   "instantiation": "true",
@@ -31,8 +34,11 @@
     "Snapmaker A350 Dual QSKit (0.6 nozzle)",
     "Snapmaker A350 Dual QSKit (0.8 nozzle)",
     "Snapmaker Artisan (0.4 nozzle)",
+    "Snapmaker Artisan RELOADED (0.4 nozzle)",
     "Snapmaker Artisan (0.6 nozzle)",
-    "Snapmaker Artisan (0.8 nozzle)"
+    "Snapmaker Artisan RELOADED (0.6 nozzle)",
+    "Snapmaker Artisan (0.8 nozzle)",
+    "Snapmaker Artisan RELOADED (0.8 nozzle)"
   ],
   "complete_print_exhaust_fan_speed": [
     "80"
@@ -46,12 +52,8 @@
   "during_print_exhaust_fan_speed": [
     "60"
   ],
-  "eng_plate_temp": [
-    "0"
-  ],
-  "eng_plate_temp_initial_layer": [
-    "0"
-  ],
+  "eng_plate_temp": ["0"],
+  "eng_plate_temp_initial_layer": ["0"],
   "fan_max_speed": [
     "70"
   ],
@@ -74,7 +76,7 @@
     "1.22"
   ],
   "filament_deretraction_speed": [
-    "25"
+    "15"
   ],
   "filament_end_gcode": [
     ""
@@ -92,7 +94,7 @@
     "35"
   ],
   "filament_max_volumetric_speed": [
-    "4.5"
+    "4.0"
   ],
   "filament_minimal_purge_on_wipe_tower": [
     "0"
@@ -110,7 +112,7 @@
     "!! It needs to be dried before use.\nSunlu TPU 95A\n"
   ],
   "filament_retract_length_toolchange": [
-    "nil"
+    "4"
   ],
   "filament_retract_when_changing_layer": [
     "0"
@@ -119,7 +121,7 @@
     "nil"
   ],
   "filament_retraction_speed": [
-    "25"
+    "15"
   ],
   "filament_settings_id": [
     "Snapmaker_TPU"
@@ -148,12 +150,8 @@
   "graphic_effect_plate_temp_initial_layer": [
     "0"
   ],
-  "hot_plate_temp": [
-    "60"
-  ],
-  "hot_plate_temp_initial_layer": [
-    "65"
-  ],
+  "hot_plate_temp": ["60"],
+  "hot_plate_temp_initial_layer": ["65"],
   "nozzle_temperature": [
     "225"
   ],
@@ -167,29 +165,22 @@
     "0.4157"
   ],
   "pressure_advance": [
-    "0.01"
-  ],
-  "slow_down_for_layer_cooling": [
     "0"
   ],
-  "supertack_plate_temp": [
-    "35"
+  "slow_down_for_layer_cooling": [
+    "1"
   ],
-  "supertack_plate_temp_initial_layer": [
-    "35"
+  "slow_down_layer_time": [
+    "12"
   ],
+  "supertack_plate_temp": ["0"],
+  "supertack_plate_temp_initial_layer": ["0"],
   "temperature_vitrification": [
     "45"
   ],
-  "textured_plate_temp": [
-    "0"
-  ],
-  "textured_plate_temp_initial_layer": [
-    "0"
-  ],
-  "bed_type": [
-    "Hot Plate"
-  ],
+  "textured_plate_temp": ["60"],
+  "textured_plate_temp_initial_layer": ["65"],
+  "bed_type": ["Hot Plate"],
   "filament_load_time": [
     "2"
   ],

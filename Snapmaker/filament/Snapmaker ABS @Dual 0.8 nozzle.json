@@ -1,4 +1,14 @@
 {
+  "supertack_plate_temp_initial_layer": ["0"],
+  "supertack_plate_temp": ["0"],
+  "eng_plate_temp_initial_layer": ["0"],
+  "eng_plate_temp": ["0"],
+  "bed_type": ["Hot Plate"],
+  "textured_plate_temp_initial_layer": ["95"],
+  "textured_plate_temp": ["100"],
+  "enable_pressure_advance": [
+    "0"
+  ],
   "type": "filament",
   "from": "system",
   "instantiation": "true",
@@ -14,7 +24,8 @@
     "Snapmaker A350 Dual BKit (0.8 nozzle)",
     "Snapmaker A350 Dual QS+B Kit (0.8 nozzle)",
     "Snapmaker A350 Dual QSKit (0.8 nozzle)",
-    "Snapmaker Artisan (0.8 nozzle)"
+    "Snapmaker Artisan (0.8 nozzle)",
+        "Snapmaker Artisan RELOADED (0.8 nozzle)"
   ],
   "filament_max_volumetric_speed": [
     "16"
@@ -55,12 +66,8 @@
   "filament_unloading_speed_start": [
     "35"
   ],
-  "hot_plate_temp": [
-    "110"
-  ],
-  "hot_plate_temp_initial_layer": [
-    "105"
-  ],
+  "hot_plate_temp": ["100"],
+  "hot_plate_temp_initial_layer": ["95"],
   "overhang_fan_speed": [
     "20"
   ],
@@ -68,7 +75,7 @@
     "0.4157"
   ],
   "pressure_advance": [
-    "0.02"
+    "0"
   ],
   "filament_load_time": [
     "2"

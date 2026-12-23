@@ -27,6 +27,7 @@
   "overhang_3_4_speed": "10",
   "layer_height": "0.25",
   "initial_layer_print_height": "0.25",
+  "initial_layer_line_width": "0.4",
   "detect_overhang_wall": "0",
   "reduce_crossing_wall": "0",
   "ensure_vertical_shell_thickness": "none",

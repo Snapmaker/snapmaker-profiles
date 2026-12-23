@@ -1,4 +1,6 @@
 {
+  "supertack_plate_temp_initial_layer": ["0"],
+  "supertack_plate_temp": ["0"],
   "type": "filament",
   "from": "system",
   "instantiation": "true",
@@ -6,7 +8,8 @@
   "setting_id": "3540754477",
   "inherits": "fdm_filament_abs_category",
   "compatible_printers": [
-    "Snapmaker Artisan (0.4 nozzle)"
+    "Snapmaker Artisan (0.4 nozzle)",
+        "Snapmaker Artisan RELOADED (0.4 nozzle)"
   ],
   "compatible_prints": [
     "0.25 Benchy @Snapmaker Artisan (0.4 nozzle)"
@@ -63,14 +66,10 @@
     "60"
   ],
   "enable_pressure_advance": [
-    "1"
-  ],
-  "eng_plate_temp": [
     "0"
   ],
-  "eng_plate_temp_initial_layer": [
-    "0"
-  ],
+  "eng_plate_temp": ["0"],
+  "eng_plate_temp_initial_layer": ["0"],
   "filament_cooling_final_speed": [
     "60"
   ],
@@ -134,12 +133,8 @@
   "filament_vendor": [
     "Snapmaker"
   ],
-  "hot_plate_temp": [
-    "110"
-  ],
-  "hot_plate_temp_initial_layer": [
-    "105"
-  ],
+  "hot_plate_temp": ["100"],
+  "hot_plate_temp_initial_layer": ["95"],
   "nozzle_temperature_initial_layer": [
     "265"
   ],
@@ -147,17 +142,11 @@
     "0.4157"
   ],
   "pressure_advance": [
-    "0.02"
-  ],
-  "textured_plate_temp": [
     "0"
   ],
-  "textured_plate_temp_initial_layer": [
-    "0"
-  ],
-  "bed_type": [
-    "Hot Plate"
-  ],
+  "textured_plate_temp": ["100"],
+  "textured_plate_temp_initial_layer": ["95"],
+  "bed_type": ["Hot Plate"],
   "filament_load_time": [
     "2"
   ],
