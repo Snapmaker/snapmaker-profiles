@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "PolyTerra PLA @0.2 nozzle",
-  "setting_id": "409934824",
-  "inherits": "fdm_filament_pla_category",
+  "setting_id": "PN-98-002",
+  "inherits": "PolyTerra PLA @base",
   "compatible_printers": [
     "Snapmaker A250 (0.2 nozzle)",
     "Snapmaker A250 BKit (0.2 nozzle)",

@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker ABS @0.2 nozzle",
-  "setting_id": "363717724",
-  "inherits": "fdm_filament_abs_category",
+  "setting_id": "SMC-01-010",
+  "inherits": "Snapmaker ABS @base",
   "compatible_printers": [
     "Snapmaker A250 (0.2 nozzle)",
     "Snapmaker A250 BKit (0.2 nozzle)",

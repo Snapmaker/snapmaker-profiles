@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker ASA @J1 0.2 nozzle",
-  "setting_id": "924839906",
-  "inherits": "Snapmaker ASA @J1 base",
+  "setting_id": "SMC-02-002",
+  "inherits": "Snapmaker ASA @base",
   "compatible_printers": [
     "Snapmaker J1 (0.2 nozzle)"
   ],

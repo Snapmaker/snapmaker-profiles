@@ -1,0 +1,11 @@
+{
+    "type": "filament",
+    "from": "system",
+    "instantiation": "false",
+    "name": "Generic PLA-CF @base",
+    "inherits": "fdm_filament_pla_cf_category",
+    "filament_vendor": [
+        "Generic"
+    ],
+    "filament_id": "GNA-13"
+}

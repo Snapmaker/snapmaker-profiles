@@ -3,12 +3,14 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker Breakaway Support @J1",
-  "filament_id": "4227461134",
-  "inherits": "fdm_filament_support_breakaway_category",
+  "inherits": "Snapmaker Breakaway Support @base",
   "compatible_printers": [
     "Snapmaker J1 (0.4 nozzle)",
     "Snapmaker J1 (0.6 nozzle)",
     "Snapmaker J1 (0.8 nozzle)"
   ],
-  "filament_type": ["Breakaway Support"]
+  "filament_type": [
+    "Breakaway Support"
+  ],
+  "setting_id": "SMG-99-002"
 }

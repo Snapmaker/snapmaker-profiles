@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker PLA Eco @Dual",
-  "setting_id": "2158656028",
-  "inherits": "fdm_filament_pla_category",
+  "setting_id": "SMA-99-006",
+  "inherits": "Snapmaker PLA Eco @base",
   "compatible_printers": [
     "Snapmaker A250 Dual (0.4 nozzle)",
     "Snapmaker A250 Dual (0.6 nozzle)",

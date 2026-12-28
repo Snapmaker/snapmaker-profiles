@@ -3,8 +3,8 @@
     "from": "system",
     "instantiation": "true",
     "name": "Snapmaker PLA SnapSpeed @Dual",
-    "setting_id": "39594029641",
-    "inherits": "fdm_filament_pla_hs_category",
+    "setting_id": "SMA-01-006",
+    "inherits": "Snapmaker PLA SnapSpeed @base",
     "compatible_printers": [
         "Snapmaker A250 Dual (0.2 nozzle)",
         "Snapmaker A250 Dual (0.4 nozzle)",

@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker PLA Metal @J1 0.2 nozzle",
-  "setting_id": "2833378734",
-  "inherits": "Snapmaker PLA Metal @J1 base",
+  "setting_id": "SMA-98-002",
+  "inherits": "Snapmaker PLA Metal @base",
   "compatible_printers": [
     "Snapmaker J1 (0.2 nozzle)"
   ],

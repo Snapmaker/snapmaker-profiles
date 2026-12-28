@@ -1,0 +1,14 @@
+{
+    "type": "filament",
+    "from": "system",
+    "instantiation": "false",
+    "name": "Generic PHA @base",
+    "inherits": "fdm_filament_pha_category",
+    "filament_id": "GNM-99",
+    "filament_vendor": [
+        "Generic"
+    ],
+    "filament_type": [
+        "PHA"
+    ]
+}

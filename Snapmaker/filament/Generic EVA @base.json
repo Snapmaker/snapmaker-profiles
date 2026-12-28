@@ -1,0 +1,14 @@
+{
+    "type": "filament",
+    "from": "system",
+    "instantiation": "false",
+    "name": "Generic EVA @base",
+    "inherits": "fdm_filament_eva_category",
+    "filament_id": "GNI-99",
+    "filament_vendor": [
+        "Generic"
+    ],
+    "filament_type": [
+        "EVA"
+    ]
+}

@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker PLA Silk @J1 0.2 nozzle",
-  "setting_id": "1135517568",
-  "inherits": "Snapmaker PLA Silk @J1 base",
+  "setting_id": "SMA-03-002",
+  "inherits": "Snapmaker PLA Silk @base",
   "compatible_printers": [
     "Snapmaker J1 (0.2 nozzle)"
   ],

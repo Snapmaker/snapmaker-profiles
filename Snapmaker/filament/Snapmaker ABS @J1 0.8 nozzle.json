@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker ABS @J1 0.8 nozzle",
-  "setting_id": "2302229921",
-  "inherits": "Snapmaker ABS @J1 base",
+  "setting_id": "SMC-01-004",
+  "inherits": "Snapmaker ABS @base",
   "compatible_printers": [
     "Snapmaker J1 (0.8 nozzle)"
   ],
@@ -43,5 +43,32 @@
   ],
   "pressure_advance": [
     "0.02"
+  ],
+  "filament_cooling_initial_speed": [
+    "2.2"
+  ],
+  "filament_unload_time": [
+    "0"
+  ],
+  "filament_load_time": [
+    "0"
+  ],
+  "filament_unloading_speed": [
+    "25"
+  ],
+  "filament_loading_speed_start": [
+    "3"
+  ],
+  "filament_unloading_speed_start": [
+    "3"
+  ],
+  "filament_cooling_final_speed": [
+    "3.4"
+  ],
+  "filament_loading_speed": [
+    "25"
+  ],
+  "filament_cooling_moves": [
+    "0"
   ]
 }

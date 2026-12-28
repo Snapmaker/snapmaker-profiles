@@ -1,0 +1,54 @@
+{
+  "type": "filament",
+  "from": "system",
+  "instantiation": "false",
+  "name": "Snapmaker PET @base",
+  "inherits": "fdm_filament_pet_category",
+  "filament_loading_speed_start": [
+    "35"
+  ],
+  "filament_max_volumetric_speed": [
+    "6.8"
+  ],
+  "filament_unloading_speed_start": [
+    "35"
+  ],
+  "filament_cooling_initial_speed": [
+    "35"
+  ],
+  "filament_cooling_final_speed": [
+    "60"
+  ],
+  "enable_pressure_advance": [
+    "1"
+  ],
+  "filament_loading_speed": [
+    "35"
+  ],
+  "filament_unload_time": [
+    "2"
+  ],
+  "fan_max_speed": [
+    "50"
+  ],
+  "slow_down_min_speed": [
+    "35"
+  ],
+  "filament_load_time": [
+    "2"
+  ],
+  "filament_id": "SMB-98",
+  "fan_min_speed": [
+    "26"
+  ],
+  "filament_unloading_speed": [
+    "35"
+  ],
+  "filament_cooling_moves": [
+    "2"
+  ],
+  "overhang_fan_speed": [
+    "40"
+  ],
+  "compatible_printers": []
+}

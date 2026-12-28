@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker ASA @0.2 nozzle",
-  "setting_id": "978004695",
-  "inherits": "fdm_filament_asa_category",
+  "setting_id": "SMC-02-008",
+  "inherits": "Snapmaker ASA @base",
   "compatible_printers": [
     "Snapmaker A250 (0.2 nozzle)",
     "Snapmaker A250 BKit (0.2 nozzle)",

@@ -3,9 +3,8 @@
     "from": "system",
     "instantiation": "true",
     "name": "Generic TPU @U1 0.4 nozzle",
-    "setting_id": "GFSR99",
-    "filament_id": "GFU99",
-    "inherits": "Generic TPU @U1 base",
+    "setting_id": "GND-99-001",
+    "inherits": "Generic TPU @base",
     "filament_max_volumetric_speed": [
         "3.2"
     ],

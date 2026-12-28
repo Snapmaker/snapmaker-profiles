@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker PVA",
-  "setting_id": "3741816734",
-  "inherits": "fdm_filament_pva_category",
+  "setting_id": "SMG-01-006",
+  "inherits": "Snapmaker PVA @base",
   "compatible_printers": [
     "Snapmaker A250 (0.4 nozzle)",
     "Snapmaker A250 (0.6 nozzle)",

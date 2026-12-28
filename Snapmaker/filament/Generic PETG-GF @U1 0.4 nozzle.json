@@ -3,8 +3,8 @@
     "from": "system",
     "instantiation": "true",
     "name": "Generic PETG-GF @U1 0.4 nozzle",
-    "setting_id": "GFSG50_022",
-    "inherits": "Generic PETG-GF @U1 base",
+    "setting_id": "GNB-98-001",
+    "inherits": "Generic PETG-GF @base",
     "fan_cooling_layer_time": [
         "30"
     ],
@@ -65,7 +65,10 @@
     "filament_flow_ratio": [
         "0.95"
     ],
-    "filament_flow_support": ["standard","high_flow"],
+    "filament_flow_support": [
+        "standard",
+        "high_flow"
+    ],
     "filament_multitool_ramming_flow": [
         "10"
     ],

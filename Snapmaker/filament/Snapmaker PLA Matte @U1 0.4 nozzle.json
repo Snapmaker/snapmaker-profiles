@@ -3,8 +3,8 @@
     "from": "system",
     "instantiation": "true",
     "name": "Snapmaker PLA Matte @U1 0.4 nozzle",
-    "setting_id": "119531393501",
-    "inherits": "Snapmaker PLA Matte @U1 base",
+    "setting_id": "SMA-02-002",
+    "inherits": "Snapmaker PLA Matte @base",
     "compatible_printers": [
         "Snapmaker U1 (0.4 nozzle)"
     ],
@@ -24,7 +24,10 @@
     "during_print_exhaust_fan_speed": [
         "70"
     ],
-    "enable_pressure_advance": ["0", "1"],
+    "enable_pressure_advance": [
+        "0",
+        "1"
+    ],
     "eng_plate_temp": [
         "60"
     ],
@@ -143,7 +146,10 @@
     "pellet_flow_coefficient": [
         "0.4157"
     ],
-    "pressure_advance": ["0.02", "0.024"],
+    "pressure_advance": [
+        "0.02",
+        "0.024"
+    ],
     "required_nozzle_HRC": [
         "0"
     ],
@@ -166,11 +172,22 @@
         "5",
         "5"
     ],
-    "graphic_effect_plate_temp": ["70"],
-    "graphic_effect_plate_temp_initial_layer": ["70"],
-    "filament_flow_support": ["standard", "high_flow"],
-    "supertack_plate_temp": ["45"],
-    "supertack_plate_temp_initial_layer": ["45"],
+    "graphic_effect_plate_temp": [
+        "70"
+    ],
+    "graphic_effect_plate_temp_initial_layer": [
+        "70"
+    ],
+    "filament_flow_support": [
+        "standard",
+        "high_flow"
+    ],
+    "supertack_plate_temp": [
+        "45"
+    ],
+    "supertack_plate_temp_initial_layer": [
+        "45"
+    ],
     "filament_settings_id": [
         "Snapmaker_PLA"
     ],

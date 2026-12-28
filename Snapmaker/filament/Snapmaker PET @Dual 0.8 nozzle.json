@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker PET @Dual 0.8 nozzle",
-  "setting_id": "145337790",
-  "inherits": "Snapmaker PET @Dual base",
+  "setting_id": "SMB-98-001",
+  "inherits": "Snapmaker PET @base",
   "compatible_printers": [
     "Snapmaker A250 Dual (0.8 nozzle)"
   ],

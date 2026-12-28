@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker PLA-CF @U1 0.8 nozzle",
-  "setting_id": "GFSL9811",
-  "inherits": "Snapmaker PLA-CF @U1 base",
+  "setting_id": "SMA-13-005",
+  "inherits": "Snapmaker PLA-CF @base",
   "compatible_printers": [
     "Snapmaker U1 (0.8 nozzle)"
   ],
@@ -32,7 +32,9 @@
   "filament_retract_length_toolchange": [
     "10"
   ],
-  "filament_retraction_length": ["1.5"],
+  "filament_retraction_length": [
+    "1.5"
+  ],
   "filament_z_hop": [
     "nil"
   ],
@@ -78,8 +80,79 @@
   "pellet_flow_coefficient": [
     "0.4157"
   ],
-  "supertack_plate_temp": ["45"],
-  "supertack_plate_temp_initial_layer": ["45"],
-  "graphic_effect_plate_temp": ["0"],
-  "graphic_effect_plate_temp_initial_layer": ["0"]
+  "supertack_plate_temp": [
+    "45"
+  ],
+  "supertack_plate_temp_initial_layer": [
+    "45"
+  ],
+  "graphic_effect_plate_temp": [
+    "0"
+  ],
+  "graphic_effect_plate_temp_initial_layer": [
+    "0"
+  ],
+  "cool_plate_temp_initial_layer": [
+    "45"
+  ],
+  "cool_plate_temp": [
+    "45"
+  ],
+  "textured_plate_temp": [
+    "65"
+  ],
+  "filament_cooling_initial_speed": [
+    "2.2"
+  ],
+  "hot_plate_temp_initial_layer": [
+    "65"
+  ],
+  "slow_down_min_speed": [
+    "20"
+  ],
+  "hot_plate_temp": [
+    "65"
+  ],
+  "temperature_vitrification": [
+    "45"
+  ],
+  "filament_unloading_speed": [
+    "90"
+  ],
+  "complete_print_exhaust_fan_speed": [
+    "70"
+  ],
+  "overhang_fan_threshold": [
+    "50%"
+  ],
+  "filament_loading_speed_start": [
+    "3"
+  ],
+  "filament_unloading_speed_start": [
+    "100"
+  ],
+  "during_print_exhaust_fan_speed": [
+    "70"
+  ],
+  "filament_cooling_final_speed": [
+    "3.4"
+  ],
+  "filament_loading_speed": [
+    "28"
+  ],
+  "chamber_temperatures": [
+    "0"
+  ],
+  "filament_cooling_moves": [
+    "4"
+  ],
+  "filament_retraction_speed": [
+    "nil"
+  ],
+  "filament_settings_id": [
+    "PLA CF"
+  ],
+  "textured_plate_temp_initial_layer": [
+    "65"
+  ]
 }

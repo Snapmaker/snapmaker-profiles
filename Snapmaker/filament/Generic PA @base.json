@@ -1,0 +1,14 @@
+{
+    "type": "filament",
+    "from": "system",
+    "instantiation": "false",
+    "name": "Generic PA @base",
+    "inherits": "fdm_filament_pa_category",
+    "filament_id": "GNE-99",
+    "filament_vendor": [
+        "Generic"
+    ],
+    "filament_type": [
+        "PA"
+    ]
+}

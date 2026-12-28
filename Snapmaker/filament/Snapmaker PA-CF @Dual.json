@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker PA-CF @Dual",
-  "setting_id": "2799665789",
-  "inherits": "fdm_filament_pa_cf_category",
+  "setting_id": "SME-98-002",
+  "inherits": "Snapmaker PA-CF @base",
   "compatible_printers": [
     "Snapmaker A250 Dual (0.4 nozzle)",
     "Snapmaker A250 Dual (0.6 nozzle)",

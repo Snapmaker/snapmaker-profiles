@@ -3,8 +3,7 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker PLA Rainbow @U1 0.2 nozzle",
-  "inherits": "Snapmaker PLA Rainbow @U1 base",
-  "filament_id": "SNPPRB001",
+  "inherits": "Snapmaker PLA Rainbow @base",
   "compatible_printers": [
     "Snapmaker U1 (0.2 nozzle)"
   ],
@@ -80,8 +79,12 @@
   "slow_down_min_speed": [
     "20"
   ],
-  "supertack_plate_temp": ["45"],
-  "supertack_plate_temp_initial_layer": ["45"],
+  "supertack_plate_temp": [
+    "45"
+  ],
+  "supertack_plate_temp_initial_layer": [
+    "45"
+  ],
   "temperature_vitrification": [
     "45"
   ],
@@ -90,5 +93,6 @@
   ],
   "textured_plate_temp_initial_layer": [
     "65"
-  ]
+  ],
+  "setting_id": "SMA-09-001"
 }

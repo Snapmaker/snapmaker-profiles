@@ -3,8 +3,8 @@
     "from": "system",
     "instantiation": "true",
     "name": "Generic PCTG @U1 0.4 nozzle",
-    "setting_id": "GFSG97_001",
-    "inherits": "Generic PCTG @U1 base",
+    "setting_id": "GNH-99-001",
+    "inherits": "Generic PCTG @base",
     "compatible_printers": [
         "Snapmaker U1 (0.4 nozzle)"
     ],
@@ -51,7 +51,16 @@
         "1"
     ],
     "renamed_from": "Generic PCTG",
-    "filament_flow_support": ["standard","high_flow"],
-    "filament_retraction_length": ["nil","0.6"],
-    "filament_z_hop_types": ["nil","Slope Lift"]
+    "filament_flow_support": [
+        "standard",
+        "high_flow"
+    ],
+    "filament_retraction_length": [
+        "nil",
+        "0.6"
+    ],
+    "filament_z_hop_types": [
+        "nil",
+        "Slope Lift"
+    ]
 }

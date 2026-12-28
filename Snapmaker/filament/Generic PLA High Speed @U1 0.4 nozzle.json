@@ -3,8 +3,8 @@
     "from": "system",
     "instantiation": "true",
     "name": "Generic PLA High Speed @U1 0.4 nozzle",
-    "setting_id": "GFSL95_0011",
-    "inherits": "Generic PLA High Speed @U1 base",
+    "setting_id": "GNA-98-002",
+    "inherits": "Generic PLA High Speed @base",
     "slow_down_layer_time": [
         "4"
     ],
@@ -107,7 +107,10 @@
     "filament_flow_ratio": [
         "0.98"
     ],
-    "filament_flow_support": ["standard","high_flow"],
+    "filament_flow_support": [
+        "standard",
+        "high_flow"
+    ],
     "filament_loading_speed": [
         "28"
     ],
@@ -117,7 +120,10 @@
     "filament_max_volumetric_speed": [
         "18"
     ],
-    "filament_retraction_length": ["nil","0.8"],
+    "filament_retraction_length": [
+        "nil",
+        "0.8"
+    ],
     "filament_retraction_speed": [
         "nil"
     ],
@@ -133,7 +139,10 @@
     "filament_z_hop": [
         "nil"
     ],
-    "filament_z_hop_types": ["nil","Slope Lift"],
+    "filament_z_hop_types": [
+        "nil",
+        "Slope Lift"
+    ],
     "nozzle_temperature": [
         "220"
     ],

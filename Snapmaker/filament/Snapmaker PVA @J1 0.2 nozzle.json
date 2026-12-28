@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker PVA @J1 0.2 nozzle",
-  "setting_id": "1311098152",
-  "inherits": "Snapmaker PVA @J1 base",
+  "setting_id": "SMG-01-002",
+  "inherits": "Snapmaker PVA @base",
   "compatible_printers": [
     "Snapmaker J1 (0.2 nozzle)"
   ],

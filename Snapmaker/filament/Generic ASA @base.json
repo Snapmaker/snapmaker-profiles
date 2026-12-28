@@ -1,0 +1,137 @@
+{
+    "type": "filament",
+    "from": "system",
+    "instantiation": "false",
+    "name": "Generic ASA @base",
+    "inherits": "fdm_filament_asa_category",
+    "filament_retraction_length": [
+        "nil"
+    ],
+    "filament_z_hop": [
+        "nil"
+    ],
+    "pellet_flow_coefficient": [
+        "0.4157"
+    ],
+    "fan_cooling_layer_time": [
+        "35"
+    ],
+    "filament_multitool_ramming_flow": [
+        "12"
+    ],
+    "filament_loading_speed_start": [
+        "3"
+    ],
+    "slow_down_layer_time": [
+        "3"
+    ],
+    "filament_max_volumetric_speed": [
+        "12"
+    ],
+    "filament_unloading_speed_start": [
+        "100"
+    ],
+    "textured_plate_temp": [
+        "90"
+    ],
+    "during_print_exhaust_fan_speed": [
+        "70"
+    ],
+    "enable_pressure_advance": [
+        "0"
+    ],
+    "filament_cooling_final_speed": [
+        "3.4"
+    ],
+    "filament_cooling_initial_speed": [
+        "2.2"
+    ],
+    "filament_flow_support": [
+        "standard"
+    ],
+    "fan_max_speed": [
+        "80"
+    ],
+    "filament_loading_speed": [
+        "28"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "90"
+    ],
+    "chamber_temperatures": [
+        "0"
+    ],
+    "fan_min_speed": [
+        "10"
+    ],
+    "eng_plate_temp_initial_layer": [
+        "90"
+    ],
+    "hot_plate_temp": [
+        "90"
+    ],
+    "filament_vendor": [
+        "Generic"
+    ],
+    "temperature_vitrification": [
+        "100"
+    ],
+    "filament_minimal_purge_on_wipe_tower": [
+        "15"
+    ],
+    "eng_plate_temp": [
+        "90"
+    ],
+    "filament_flow_ratio": [
+        "0.95"
+    ],
+    "filament_unloading_speed": [
+        "90"
+    ],
+    "filament_retract_length_toolchange": [
+        "10"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "260"
+    ],
+    "filament_is_high_temperature": [
+        "1"
+    ],
+    "filament_start_gcode": [
+        ""
+    ],
+    "complete_print_exhaust_fan_speed": [
+        "70"
+    ],
+    "nozzle_temperature": [
+        "260"
+    ],
+    "filament_end_gcode": [
+        ""
+    ],
+    "filament_cost": [
+        "20"
+    ],
+    "filament_cooling_moves": [
+        "4"
+    ],
+    "filament_multitool_ramming": [
+        "1"
+    ],
+    "overhang_fan_speed": [
+        "80"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "90"
+    ],
+    "filament_multitool_ramming_volume": [
+        "0.5"
+    ],
+    "close_fan_the_first_x_layers": [
+        "3"
+    ],
+    "pressure_advance": [
+        "0.02"
+    ],
+    "filament_id": "GNC-02"
+}

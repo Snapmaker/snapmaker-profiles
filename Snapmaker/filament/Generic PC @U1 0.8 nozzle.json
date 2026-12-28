@@ -3,8 +3,8 @@
     "from": "system",
     "instantiation": "true",
     "name": "Generic PC @U1 0.8 nozzle",
-    "setting_id": "GFSC99",
-    "inherits": "Generic PC @U1 base",
+    "setting_id": "GNF-01-003",
+    "inherits": "Generic PC @base",
     "compatible_printers": [
         "Snapmaker U1 (0.8 nozzle)"
     ],
@@ -248,8 +248,12 @@
     "slow_down_min_speed": [
         "20"
     ],
-    "supertack_plate_temp": ["0"],
-    "supertack_plate_temp_initial_layer": ["0"],
+    "supertack_plate_temp": [
+        "0"
+    ],
+    "supertack_plate_temp_initial_layer": [
+        "0"
+    ],
     "support_material_interface_fan_speed": [
         "-1"
     ],

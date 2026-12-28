@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "PolyTerra PLA @J1 0.2 nozzle",
-  "setting_id": "1072374370",
-  "inherits": "PolyTerra PLA @J1 base",
+  "setting_id": "PN-98-006",
+  "inherits": "PolyTerra PLA @base",
   "compatible_printers": [
     "Snapmaker J1 (0.2 nozzle)"
   ],

@@ -3,7 +3,7 @@
 	"updated_date": "2026-11-02",
 	"filaments": [
 	  {
-	    "filament_id": "1682237920",
+	    "filament_id": "SMC-01",
 	    "filament_name": "Snapmaker ABS @U1",
 	    "filament_type": "ABS",
 	    "enabled": true,
@@ -111,7 +111,7 @@
 	    ]
 	  },
 	  {
-	    "filament_id": "12471727060",
+	    "filament_id": "SMC-02",
 	    "filament_name": "Snapmaker ASA @U1",
 	    "filament_type": "ASA",
 	    "enabled": true,
@@ -169,7 +169,7 @@
 	    ]
 	  },
 	  {
-	    "filament_id": "GFG96",
+	    "filament_id": "SMB-01",
 	    "filament_name": "Snapmaker PETG HF @U1",
 	    "filament_type": "PETG HF",
 	    "enabled": true,
@@ -417,7 +417,7 @@
 	    ]
 	  },
 	  {
-	    "filament_id": "PETG_TRANSLUCENT_001",
+	    "filament_id": "SMB-02",
 	    "filament_name": "Snapmaker PETG Translucent @U1",
 	    "filament_type": "PETG Translucent",
 	    "enabled": true,
@@ -515,7 +515,7 @@
 	    ]
 	  },
 	  {
-	    "filament_id": "10425112260",
+	    "filament_id": "SMB-03",
 	    "filament_name": "Snapmaker PETG-CF @U1",
 	    "filament_type": "PETG-CF",
 	    "enabled": true,
@@ -593,7 +593,7 @@
 	    ]
 	  },
 	  {
-	    "filament_id": "14170311270",
+	    "filament_id": "SMA-05",
 	    "filament_name": "Snapmaker PLA Full Spectrum @U1",
 	    "filament_type": "PLA Full Spectrum",
 	    "enabled": true,
@@ -724,7 +724,7 @@
 	    ]
 	  },
 	  {
-	    "filament_id": "141703112701",
+	    "filament_id": "SMA-02",
 	    "filament_name": "Snapmaker PLA Matte @U1",
 	    "filament_type": "PLA Matte",
 	    "enabled": true,
@@ -962,7 +962,7 @@
 	    ]
 	  },
 	  {
-	    "filament_id": "11813638720",
+	    "filament_id": "SMA-03",
 	    "filament_name": "Snapmaker PLA Silk @U1",
 	    "filament_type": "PLA Silk",
 	    "enabled": true,
@@ -1180,7 +1180,7 @@
 	    ]
 	  },
 	  {
-	    "filament_id": "141703112701",
+	    "filament_id": "SMA-01",
 	    "filament_name": "Snapmaker PLA SnapSpeed @U1",
 	    "filament_type": "PLA SnapSpeed",
 	    "enabled": true,
@@ -1528,7 +1528,7 @@
 	    ]
 	  },
 	  {
-	    "filament_id": "SPTR001",
+	    "filament_id": "SMA-06",
 	    "filament_name": "Snapmaker PLA Translucent @U1",
 	    "filament_type": "PLA Translucent",
 	    "enabled": true,
@@ -1636,7 +1636,7 @@
 	    ]
 	  },
 	  {
-	    "filament_id": "17021473250",
+	    "filament_id": "SMA-13",
 	    "filament_name": "Snapmaker PLA-CF @U1",
 	    "filament_type": "PLA-CF",
 	    "enabled": true,
@@ -1714,7 +1714,7 @@
 	    ]
 	  },
 	  {
-	    "filament_id": "GFU99",
+	    "filament_id": "SMD-02",
 	    "filament_name": "Snapmaker TPU 90A @U1",
 	    "filament_type": "TPU 90A",
 	    "enabled": true,
@@ -1752,7 +1752,7 @@
 	    ]
 	  },
 	  {
-	    "filament_id": "GFU99",
+	    "filament_id": "SMD-01",
 	    "filament_name": "Snapmaker TPU 95A HF @U1",
 	    "filament_type": "TPU 95A HF",
 	    "enabled": true,
@@ -1850,7 +1850,7 @@
 	    ]
 	  },
 	  {
-	    "filament_id": "GFL9922",
+	    "filament_id": "SMA-04",
 	    "filament_name": "Snapmaker PLA Wood @U1",
 	    "filament_type": "PLA",
 	    "enabled": true,
@@ -1898,7 +1898,7 @@
 	    ]
 	  },
 	  {
-	    "filament_id": "1417031127011",
+	    "filament_id": "SMA-97",
 	    "filament_name": "Snapmaker PLA Basic @U1",
 	    "filament_type": "PLA Basic",
 	    "enabled": true,
@@ -1926,7 +1926,7 @@
 	    ]
 	  },
 	  {
-	    "filament_id": "29716562900",
+	    "filament_id": "SMD-99",
 	    "filament_name": "Snapmaker TPU @U1",
 	    "filament_type": "TPU",
 	    "enabled": true,
@@ -1954,7 +1954,7 @@
 	    ]
 	  },
 	  {
-	    "filament_id": "31046369800",
+	    "filament_id": "SMG-01",
 	    "filament_name": "Snapmaker PVA @U1",
 	    "filament_type": "PVA",
 	    "enabled": true,
@@ -1972,7 +1972,7 @@
 	    ]
 	  },
 	  {
-	    "filament_id": "4227461134",
+	    "filament_id": "SMG-03",
 	    "filament_name": "Snapmaker Support For PLA @U1",
 	    "filament_type": "Support For PLA",
 	    "enabled": true,
@@ -1990,7 +1990,7 @@
 	    ]
 	  },
 	  {
-	    "filament_id": "PEBA_90A_001",
+	    "filament_id": "SMD-03",
 	    "filament_name": "Snapmaker PEBA 90A @U1",
 	    "filament_type": "PEBA 90A",
 	    "enabled": true,
@@ -2048,7 +2048,7 @@
 	    ]
 	  },
 	  {
-	    "filament_id": "SPGLOW001",
+	    "filament_id": "SMA-08",
 	    "filament_name": "Snapmaker PLA Glow @U1",
 	    "filament_type": "PLA Glow",
 	    "enabled": true,
@@ -2106,7 +2106,7 @@
 	    ]
 	  },
 	  {
-	    "filament_id": "PLA_RAINBOW_001",
+	    "filament_id": "SMA-09",
 	    "filament_name": "Snapmaker PLA Rainbow @U1",
 	    "filament_type": "PLA Rainbow",
 	    "enabled": true,
@@ -2124,7 +2124,7 @@
 	    ]
 	  },
 	  {
-	    "filament_id": "PLA_STARLIGHT_001",
+	    "filament_id": "SMA-07",
 	    "filament_name": "Snapmaker PLA Starlight @U1",
 	    "filament_type": "PLA Starlight",
 	    "enabled": true,
@@ -2172,7 +2172,7 @@
 	    ]
 	  },
 	  {
-	    "filament_id": "PLA_MARBLE_001",
+	    "filament_id": "SMA-11",
 	    "filament_name": "Snapmaker PLA Marble @U1",
 	    "filament_type": "PLA Marble",
 	    "enabled": true,
@@ -2230,7 +2230,7 @@
 	    ]
 	  },
 	  {
-	    "filament_id": "PLA_GRADIENT_001",
+	    "filament_id": "SMA-10",
 	    "filament_name": "Snapmaker PLA Gradient @U1",
 	    "filament_type": "PLA Gradient",
 	    "enabled": true,
@@ -2268,7 +2268,7 @@
 	    ]
 	  },
 	  {
-	    "filament_id": "1",
+	    "filament_id": "SME-01",
 	    "filament_name": "Snapmaker PAHT-CF @U1",
 	    "filament_type": "PAHT-CF",
 	    "enabled": true,
@@ -2286,7 +2286,7 @@
 	    ]
 	  },
 	  {
-	    "filament_id": "1",
+	    "filament_id": "SMA-12",
 	    "filament_name": "Snapmaker PLA Aero @U1",
 	    "filament_type": "PLA Aero",
 	    "enabled": true,

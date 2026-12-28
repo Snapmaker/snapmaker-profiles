@@ -1,0 +1,8 @@
+{
+    "type": "filament",
+    "from": "system",
+    "instantiation": "false",
+    "name": "Snapmaker Breakaway Support @base",
+    "inherits": "fdm_filament_support_breakaway_category",
+    "filament_id": "SMG-99"
+}

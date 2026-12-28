@@ -1,0 +1,156 @@
+{
+    "type": "filament",
+    "from": "system",
+    "instantiation": "false",
+    "name": "Snapmaker ABS Benchy @base",
+    "inherits": "fdm_filament_abs_category",
+    "textured_plate_temp_initial_layer": [
+        "0"
+    ],
+    "is_custom_defined": "0",
+    "enable_pressure_advance": [
+        "1"
+    ],
+    "filament_deretraction_speed": [
+        "55"
+    ],
+    "eng_plate_temp": [
+        "0"
+    ],
+    "slow_down_for_layer_cooling": [
+        "0"
+    ],
+    "filament_retraction_speed": [
+        "55"
+    ],
+    "complete_print_exhaust_fan_speed": [
+        "80"
+    ],
+    "filament_is_high_temperature": [
+        "0"
+    ],
+    "slow_down_layer_time": [
+        "0"
+    ],
+    "filament_unload_time": [
+        "2"
+    ],
+    "slow_down_min_speed": [
+        "0"
+    ],
+    "filament_z_hop": [
+        "0"
+    ],
+    "filament_cost": [
+        "100"
+    ],
+    "during_print_exhaust_fan_speed": [
+        "60"
+    ],
+    "filament_end_gcode": [
+        ""
+    ],
+    "filament_multitool_ramming": [
+        "0"
+    ],
+    "filament_unloading_speed_start": [
+        "35"
+    ],
+    "filament_loading_speed": [
+        "35"
+    ],
+    "filament_cooling_initial_speed": [
+        "35"
+    ],
+    "filament_retract_when_changing_layer": [
+        "0"
+    ],
+    "textured_plate_temp": [
+        "0"
+    ],
+    "filament_flow_ratio": [
+        "0.95"
+    ],
+    "nozzle_temperature": [
+        "250"
+    ],
+    "filament_cooling_moves": [
+        "2"
+    ],
+    "filament_wipe": [
+        "0"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "265"
+    ],
+    "filament_retract_length_toolchange": [
+        "nil"
+    ],
+    "filament_notes": [
+        "eSUN ABS+\nSunlu ABS+\n"
+    ],
+    "filament_settings_id": [
+        "Snapmaker_ABS"
+    ],
+    "bed_type": [
+        "Hot Plate"
+    ],
+    "filament_minimal_purge_on_wipe_tower": [
+        "0"
+    ],
+    "filament_unloading_speed": [
+        "35"
+    ],
+    "filament_load_time": [
+        "2"
+    ],
+    "filament_vendor": [
+        "Snapmaker"
+    ],
+    "filament_flow_support": [
+        "standard"
+    ],
+    "filament_multitool_ramming_volume": [
+        "0"
+    ],
+    "filament_start_gcode": [
+        ""
+    ],
+    "hot_plate_temp_initial_layer": [
+        "105"
+    ],
+    "eng_plate_temp_initial_layer": [
+        "0"
+    ],
+    "filament_loading_speed_start": [
+        "35"
+    ],
+    "filament_cooling_final_speed": [
+        "60"
+    ],
+    "hot_plate_temp": [
+        "110"
+    ],
+    "pressure_advance": [
+        "0.02"
+    ],
+    "filament_multitool_ramming_flow": [
+        "10"
+    ],
+    "filament_retraction_length": [
+        "0.5"
+    ],
+    "filament_max_volumetric_speed": [
+        "31"
+    ],
+    "fan_cooling_layer_time": [
+        "2"
+    ],
+    "overhang_fan_speed": [
+        "35"
+    ],
+    "pellet_flow_coefficient": [
+        "0.4157"
+    ],
+    "filament_id": "SMC-99"
+}

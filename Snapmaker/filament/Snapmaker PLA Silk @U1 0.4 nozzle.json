@@ -3,8 +3,8 @@
     "from": "system",
     "instantiation": "true",
     "name": "Snapmaker PLA Silk @U1 0.4 nozzle",
-    "setting_id": "1195313935011",
-    "inherits": "Snapmaker PLA Silk @U1 base",
+    "setting_id": "SMA-03-004",
+    "inherits": "Snapmaker PLA Silk @base",
     "compatible_printers": [
         "Snapmaker U1 (0.4 nozzle)"
     ],
@@ -84,7 +84,10 @@
     "filament_wipe": [
         "nil"
     ],
-    "filament_z_hop_types": ["nil", "Slope Lift"],
+    "filament_z_hop_types": [
+        "nil",
+        "Slope Lift"
+    ],
     "is_custom_defined": "0",
     "nozzle_temperature_range_high": [
         "240"
@@ -164,11 +167,22 @@
         "0.015",
         "0.015"
     ],
-    "graphic_effect_plate_temp": ["70"],
-    "graphic_effect_plate_temp_initial_layer": ["70"],
-    "filament_flow_support": ["standard", "high_flow"],
-    "supertack_plate_temp": ["45"],
-    "supertack_plate_temp_initial_layer": ["45"],
+    "graphic_effect_plate_temp": [
+        "70"
+    ],
+    "graphic_effect_plate_temp_initial_layer": [
+        "70"
+    ],
+    "filament_flow_support": [
+        "standard",
+        "high_flow"
+    ],
+    "supertack_plate_temp": [
+        "45"
+    ],
+    "supertack_plate_temp_initial_layer": [
+        "45"
+    ],
     "filament_settings_id": [
         ""
     ],

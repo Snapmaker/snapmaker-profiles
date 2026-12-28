@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker PA-CF @J1",
-  "setting_id": "2221614608",
-  "inherits": "fdm_filament_pa_cf_category",
+  "setting_id": "SME-98-003",
+  "inherits": "Snapmaker PA-CF @base",
   "compatible_printers": [
     "Snapmaker J1 (0.4 nozzle)",
     "Snapmaker J1 (0.6 nozzle)",

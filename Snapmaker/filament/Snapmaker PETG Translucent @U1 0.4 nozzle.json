@@ -3,7 +3,7 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker PETG Translucent @U1 0.4 nozzle",
-  "inherits": "Snapmaker PETG Translucent @U1 base",
+  "inherits": "Snapmaker PETG Translucent @base",
   "compatible_printers": [
     "Snapmaker U1 (0.4 nozzle)"
   ],
@@ -64,8 +64,12 @@
   "filament_z_hop_types": [
     "Slope Lift"
   ],
-  "graphic_effect_plate_temp": ["0"],
-  "graphic_effect_plate_temp_initial_layer": ["0"],
+  "graphic_effect_plate_temp": [
+    "0"
+  ],
+  "graphic_effect_plate_temp_initial_layer": [
+    "0"
+  ],
   "hot_plate_temp": [
     "80"
   ],
@@ -81,7 +85,10 @@
   "overhang_fan_threshold": [
     "10%"
   ],
-  "pressure_advance": ["0.04","0.038"],
+  "pressure_advance": [
+    "0.04",
+    "0.038"
+  ],
   "slow_down_min_speed": [
     "10"
   ],
@@ -94,15 +101,22 @@
   "filament_density": [
     "1.25"
   ],
-  "supertack_plate_temp": ["70"],
-  "supertack_plate_temp_initial_layer": ["70"],
+  "supertack_plate_temp": [
+    "70"
+  ],
+  "supertack_plate_temp_initial_layer": [
+    "70"
+  ],
   "additional_cooling_fan_speed": [
     "0"
   ],
   "enable_pressure_advance": [
     "1"
   ],
-  "filament_flow_support": ["standard", "high_flow"],
+  "filament_flow_support": [
+    "standard",
+    "high_flow"
+  ],
   "filament_max_volumetric_speed": [
     "10"
   ],
@@ -114,5 +128,6 @@
   ],
   "pellet_flow_coefficient": [
     "0.4157"
-  ]
+  ],
+  "setting_id": "SMB-02-002"
 }

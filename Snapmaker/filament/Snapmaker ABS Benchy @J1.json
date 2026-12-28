@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker ABS Benchy @J1",
-  "setting_id": "356879727",
-  "inherits": "fdm_filament_abs_category",
+  "setting_id": "SMC-99-002",
+  "inherits": "Snapmaker ABS Benchy @base",
   "compatible_printers": [
     "Snapmaker J1 (0.4 nozzle)"
   ],

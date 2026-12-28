@@ -1,0 +1,11 @@
+{
+    "type": "filament",
+    "from": "system",
+    "instantiation": "false",
+    "name": "Generic PCTG @base",
+    "inherits": "fdm_filament_pctg_category",
+    "filament_vendor": [
+        "Generic"
+    ],
+    "filament_id": "GNH-99"
+}

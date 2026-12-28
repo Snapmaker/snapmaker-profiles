@@ -3,8 +3,8 @@
     "from": "system",
     "instantiation": "true",
     "name": "Snapmaker PETG HF @U1 0.2 nozzle",
-    "setting_id": "GFSG96_01",
-    "inherits": "Snapmaker PETG HF @U1 base",
+    "setting_id": "SMB-01-003",
+    "inherits": "Snapmaker PETG HF @base",
     "filament_max_volumetric_speed": [
         "2"
     ],
@@ -462,8 +462,12 @@
     "supertack_plate_temp_initial_layer": [
         "60"
     ],
-    "textured_plate_temp": ["80"],
-    "textured_plate_temp_initial_layer": ["80"],
+    "textured_plate_temp": [
+        "80"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "80"
+    ],
     "volumetric_speed_coefficients": [
         "0 0 0 0 0 0"
     ]

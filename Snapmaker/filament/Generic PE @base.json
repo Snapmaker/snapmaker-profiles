@@ -1,0 +1,14 @@
+{
+    "type": "filament",
+    "from": "system",
+    "instantiation": "false",
+    "name": "Generic PE @base",
+    "inherits": "fdm_filament_pe_category",
+    "filament_id": "GNK-99",
+    "filament_vendor": [
+        "Generic"
+    ],
+    "filament_type": [
+        "PE"
+    ]
+}

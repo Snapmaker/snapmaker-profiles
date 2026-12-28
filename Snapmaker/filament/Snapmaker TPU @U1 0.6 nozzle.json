@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker TPU @U1 0.6 nozzle",
-  "setting_id": "STPU001",
-  "inherits": "Snapmaker TPU @U1 base",
+  "setting_id": "SMD-99-002",
+  "inherits": "Snapmaker TPU @base",
   "compatible_printers": [
     "Snapmaker U1 (0.6 nozzle)"
   ],

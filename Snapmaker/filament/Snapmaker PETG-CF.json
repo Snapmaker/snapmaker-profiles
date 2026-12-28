@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker PETG-CF",
-  "setting_id": "2186648559",
-  "inherits": "fdm_filament_petg_cf_category",
+  "setting_id": "SMB-03-004",
+  "inherits": "Snapmaker PETG-CF @base",
   "compatible_printers": [
     "Snapmaker A250 (0.4 nozzle)",
     "Snapmaker A250 (0.6 nozzle)",

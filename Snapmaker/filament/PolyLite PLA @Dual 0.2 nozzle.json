@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "PolyLite PLA @Dual 0.2 nozzle",
-  "setting_id": "490991920",
-  "inherits": "PolyLite PLA @Dual base",
+  "setting_id": "PN-99-004",
+  "inherits": "PolyLite PLA @base",
   "compatible_printers": [
     "Snapmaker A250 Dual (0.2 nozzle)",
     "Snapmaker A250 Dual BKit (0.2 nozzle)",

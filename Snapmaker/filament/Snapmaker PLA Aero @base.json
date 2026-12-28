@@ -1,0 +1,15 @@
+{
+  "type": "filament",
+  "from": "system",
+  "instantiation": "false",
+  "name": "Snapmaker PLA Aero @base",
+  "inherits": "fdm_filament_pla_category",
+  "filament_adhesiveness_category": ["100"],
+  "filament_id": "SMA-12",
+  "filament_vendor": [
+    "Snapmaker"
+  ],
+  "filament_type": [
+    "PLA"
+  ]
+}

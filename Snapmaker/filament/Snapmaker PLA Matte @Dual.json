@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker PLA Matte @Dual",
-  "setting_id": "3959402964",
-  "inherits": "fdm_filament_pla_matte_category",
+  "setting_id": "SMA-02-006",
+  "inherits": "Snapmaker PLA Matte @base",
   "compatible_printers": [
     "Snapmaker A250 Dual (0.2 nozzle)",
     "Snapmaker A250 Dual (0.4 nozzle)",

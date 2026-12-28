@@ -3,8 +3,8 @@
     "from": "system",
     "instantiation": "true",
     "name": "Generic PLA High Speed @U1 0.8 nozzle",
-    "setting_id": "GFSL95_00",
-    "inherits": "Generic PLA High Speed @U1 base",
+    "setting_id": "GNA-98-004",
+    "inherits": "Generic PLA High Speed @base",
     "filament_flow_ratio": [
         "0.98",
         "0.98"

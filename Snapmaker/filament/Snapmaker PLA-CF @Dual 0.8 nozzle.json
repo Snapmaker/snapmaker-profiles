@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker PLA-CF @Dual 0.8 nozzle",
-  "setting_id": "154056642",
-  "inherits": "Snapmaker PLA-CF @Dual base",
+  "setting_id": "SMA-13-001",
+  "inherits": "Snapmaker PLA-CF @base",
   "compatible_printers": [
     "Snapmaker A250 Dual (0.8 nozzle)",
     "Snapmaker A250 Dual BKit (0.8 nozzle)",

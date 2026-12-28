@@ -3,8 +3,8 @@
     "from": "system",
     "instantiation": "true",
     "name": "Generic TPU @U1 0.8 nozzle",
-    "setting_id": "GFSR99",
-    "inherits": "Generic TPU @U1 base",
+    "setting_id": "GND-99-003",
+    "inherits": "Generic TPU @base",
     "compatible_printers": [
         "Snapmaker U1 (0.8 nozzle)"
     ],

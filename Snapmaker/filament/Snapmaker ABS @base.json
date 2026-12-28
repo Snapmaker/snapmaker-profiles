@@ -1,0 +1,125 @@
+{
+  "type": "filament",
+  "from": "system",
+  "instantiation": "false",
+  "name": "Snapmaker ABS @base",
+  "inherits": "fdm_filament_abs_category",
+  "filament_retraction_length": [
+    "0.6"
+  ],
+  "fan_cooling_layer_time": [
+    "30"
+  ],
+  "filament_multitool_ramming_flow": [
+    "10"
+  ],
+  "slow_down_layer_time": [
+    "3"
+  ],
+  "textured_plate_temp": [
+    "0"
+  ],
+  "filament_flow_support": [
+    "standard"
+  ],
+  "filament_wipe": [
+    "nil"
+  ],
+  "hot_plate_temp_initial_layer": [
+    "105"
+  ],
+  "filament_retract_when_changing_layer": [
+    "nil"
+  ],
+  "slow_down_min_speed": [
+    "20"
+  ],
+  "hot_plate_temp": [
+    "110"
+  ],
+  "eng_plate_temp_initial_layer": [
+    "0"
+  ],
+  "filament_minimal_purge_on_wipe_tower": [
+    "0"
+  ],
+  "filament_flow_ratio": [
+    "0.95"
+  ],
+  "filament_notes": [
+    "eSUN ABS+\nSunlu ABS+\n"
+  ],
+  "complete_print_exhaust_fan_speed": [
+    "80"
+  ],
+  "nozzle_temperature": [
+    "255"
+  ],
+  "filament_cost": [
+    "100"
+  ],
+  "bed_type": [
+    "Hot Plate"
+  ],
+  "is_custom_defined": "0",
+  "pressure_advance": [
+    "0.02"
+  ],
+  "filament_deretraction_speed": [
+    "nil"
+  ],
+  "compatible_printers": [],
+  "filament_z_hop": [
+    "0.7"
+  ],
+  "pellet_flow_coefficient": [
+    "0.4157"
+  ],
+  "slow_down_for_layer_cooling": [
+    "1"
+  ],
+  "during_print_exhaust_fan_speed": [
+    "60"
+  ],
+  "enable_pressure_advance": [
+    "1"
+  ],
+  "filament_vendor": [
+    "Snapmaker"
+  ],
+  "eng_plate_temp": [
+    "0"
+  ],
+  "filament_retract_length_toolchange": [
+    "nil"
+  ],
+  "nozzle_temperature_initial_layer": [
+    "265"
+  ],
+  "filament_is_high_temperature": [
+    "0"
+  ],
+  "filament_start_gcode": [
+    ""
+  ],
+  "compatible_prints": [],
+  "filament_end_gcode": [
+    ""
+  ],
+  "filament_multitool_ramming": [
+    "0"
+  ],
+  "filament_retraction_speed": [
+    "nil"
+  ],
+  "filament_settings_id": [
+    "Snapmaker_ABS"
+  ],
+  "textured_plate_temp_initial_layer": [
+    "0"
+  ],
+  "filament_multitool_ramming_volume": [
+    "0"
+  ],
+  "filament_id": "SMC-01"
+}

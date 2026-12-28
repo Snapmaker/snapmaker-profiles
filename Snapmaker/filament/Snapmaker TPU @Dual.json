@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker TPU @Dual",
-  "setting_id": "3164285683",
-  "inherits": "fdm_filament_tpu_unspecified_category",
+  "setting_id": "SMD-99-005",
+  "inherits": "Snapmaker TPU @base",
   "compatible_printers": [
     "Snapmaker A250 Dual (0.4 nozzle)",
     "Snapmaker A250 Dual (0.6 nozzle)",

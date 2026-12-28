@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker PVA @U1 0.4 nozzle",
-  "setting_id": "41452139080",
-  "inherits": "Snapmaker PVA @U1 base",
+  "setting_id": "SMG-01-003",
+  "inherits": "Snapmaker PVA @base",
   "compatible_printers": [
     "Snapmaker U1 (0.4 nozzle)"
   ],
@@ -50,8 +50,14 @@
   "filament_loading_speed_start": [
     "3"
   ],
-  "filament_max_volumetric_speed": ["5", "6"],
-  "filament_minimal_purge_on_wipe_tower": ["15", "15"],
+  "filament_max_volumetric_speed": [
+    "5",
+    "6"
+  ],
+  "filament_minimal_purge_on_wipe_tower": [
+    "15",
+    "15"
+  ],
   "filament_multitool_ramming": [
     "1"
   ],
@@ -61,7 +67,10 @@
   "filament_retract_length_toolchange": [
     "4"
   ],
-  "filament_retraction_length": ["0.4", "0.6"],
+  "filament_retraction_length": [
+    "0.4",
+    "0.6"
+  ],
   "filament_retraction_speed": [
     "nil"
   ],
@@ -74,18 +83,31 @@
   "filament_z_hop_types": [
     "Slope Lift"
   ],
-  "graphic_effect_plate_temp": ["0"],
-  "graphic_effect_plate_temp_initial_layer": ["0"],
-  "hot_plate_temp_initial_layer": ["70"],
+  "graphic_effect_plate_temp": [
+    "0"
+  ],
+  "graphic_effect_plate_temp_initial_layer": [
+    "0"
+  ],
+  "hot_plate_temp_initial_layer": [
+    "70"
+  ],
   "nozzle_temperature": [
     "240"
   ],
   "nozzle_temperature_initial_layer": [
     "240"
   ],
-  "slow_down_layer_time": ["10","7"],
-  "textured_plate_temp": ["70"],
-  "textured_plate_temp_initial_layer": ["70"],
+  "slow_down_layer_time": [
+    "10",
+    "7"
+  ],
+  "textured_plate_temp": [
+    "70"
+  ],
+  "textured_plate_temp_initial_layer": [
+    "70"
+  ],
   "filament_type": [
     "PVA"
   ],
@@ -104,8 +126,14 @@
   "filament_end_gcode": [
     ""
   ],
-  "filament_flow_ratio": ["1", "0.97"],
-  "filament_flow_support": ["standard", "high_flow"],
+  "filament_flow_ratio": [
+    "1",
+    "0.97"
+  ],
+  "filament_flow_support": [
+    "standard",
+    "high_flow"
+  ],
   "filament_multitool_ramming_flow": [
     "10"
   ],
@@ -121,7 +149,9 @@
   "filament_vendor": [
     "Snapmaker"
   ],
-  "hot_plate_temp": ["70"],
+  "hot_plate_temp": [
+    "70"
+  ],
   "pellet_flow_coefficient": [
     "0.4157"
   ],
@@ -284,8 +314,12 @@
   "slow_down_min_speed": [
     "20"
   ],
-  "supertack_plate_temp": ["45"],
-  "supertack_plate_temp_initial_layer": ["45"],
+  "supertack_plate_temp": [
+    "45"
+  ],
+  "supertack_plate_temp_initial_layer": [
+    "45"
+  ],
   "support_material_interface_fan_speed": [
     "-1"
   ],

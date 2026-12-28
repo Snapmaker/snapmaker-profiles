@@ -3,8 +3,7 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker PEBA 90A @U1 0.4 nozzle",
-  "inherits": "Snapmaker PEBA 90A @U1 base",
-  "filament_id": "SNPPEBA001",
+  "inherits": "Snapmaker PEBA 90A @base",
   "compatible_printers": [
     "Snapmaker U1 (0.4 nozzle)"
   ],
@@ -29,8 +28,14 @@
   "filament_density": [
     "1.21"
   ],
-  "filament_flow_ratio": ["1.045","1.02"],
-  "filament_max_volumetric_speed": ["5","8"],
+  "filament_flow_ratio": [
+    "1.045",
+    "1.02"
+  ],
+  "filament_max_volumetric_speed": [
+    "5",
+    "8"
+  ],
   "filament_multitool_ramming": [
     "1"
   ],
@@ -64,7 +69,10 @@
   "nozzle_temperature_range_low": [
     "200"
   ],
-  "pressure_advance": ["0.4","0.38"],
+  "pressure_advance": [
+    "0.4",
+    "0.38"
+  ],
   "reduce_fan_stop_start_freq": [
     "1"
   ],
@@ -86,6 +94,12 @@
   "textured_plate_temp_initial_layer": [
     "100"
   ],
-  "enable_pressure_advance": ["0","1"],
-  "filament_flow_support": ["standard"]
+  "enable_pressure_advance": [
+    "0",
+    "1"
+  ],
+  "filament_flow_support": [
+    "standard"
+  ],
+  "setting_id": "SMD-03-001"
 }

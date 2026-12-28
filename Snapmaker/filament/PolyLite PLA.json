@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "PolyLite PLA",
-  "setting_id": "599651858",
-  "inherits": "fdm_filament_pla_category",
+  "setting_id": "PN-99-001",
+  "inherits": "PolyLite PLA @base",
   "compatible_printers": [
     "Snapmaker A250 (0.4 nozzle)",
     "Snapmaker A250 (0.6 nozzle)",

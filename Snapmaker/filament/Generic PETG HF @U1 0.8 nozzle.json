@@ -3,8 +3,8 @@
     "from": "system",
     "instantiation": "true",
     "name": "Generic PETG HF @U1 0.8 nozzle",
-    "setting_id": "GFSG96_00",
-    "inherits": "Generic PETG HF @U1 base",
+    "setting_id": "GNB-01-004",
+    "inherits": "Generic PETG HF @base",
     "filament_retraction_length": [
         "0.4",
         "0.4"

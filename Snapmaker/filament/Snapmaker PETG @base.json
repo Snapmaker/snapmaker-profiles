@@ -1,0 +1,11 @@
+{
+  "type": "filament",
+  "from": "system",
+  "instantiation": "false",
+  "name": "Snapmaker PETG @base",
+  "inherits": "fdm_filament_petg_category",
+  "filament_vendor": [
+    "Snapmaker"
+  ],
+  "filament_id": "SMB-99"
+}

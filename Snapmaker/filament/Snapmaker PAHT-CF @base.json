@@ -1,0 +1,14 @@
+{
+  "type": "filament",
+  "from": "system",
+  "instantiation": "false",
+  "name": "Snapmaker PAHT-CF @base",
+  "inherits": "fdm_filament_paht_cf_category",
+  "filament_id": "SME-01",
+  "filament_vendor": [
+    "Snapmaker"
+  ],
+  "filament_type": [
+    "PAHT-CF"
+  ]
+}

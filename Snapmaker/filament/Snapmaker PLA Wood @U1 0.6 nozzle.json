@@ -3,8 +3,8 @@
     "from": "system",
     "instantiation": "true",
     "name": "Snapmaker PLA Wood @U1 0.6 nozzle",
-    "setting_id": "GFSL991",
-    "inherits": "Snapmaker PLA Wood @U1 base",
+    "setting_id": "SMA-04-002",
+    "inherits": "Snapmaker PLA Wood @base",
     "compatible_printers": [
         "Snapmaker U1 (0.6 nozzle)"
     ],
@@ -35,11 +35,19 @@
     "filament_flow_support": [
         "standard"
     ],
-    "graphic_effect_plate_temp": ["70"],
-    "graphic_effect_plate_temp_initial_layer": ["70"],
+    "graphic_effect_plate_temp": [
+        "70"
+    ],
+    "graphic_effect_plate_temp_initial_layer": [
+        "70"
+    ],
     "pellet_flow_coefficient": [
         "0.4157"
     ],
-    "supertack_plate_temp": ["50"],
-    "supertack_plate_temp_initial_layer": ["50"]
+    "supertack_plate_temp": [
+        "50"
+    ],
+    "supertack_plate_temp_initial_layer": [
+        "50"
+    ]
 }

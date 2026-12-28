@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker PLA Eco",
-  "setting_id": "978926393",
-  "inherits": "fdm_filament_pla_category",
+  "setting_id": "SMA-99-005",
+  "inherits": "Snapmaker PLA Eco @base",
   "compatible_printers": [
     "Snapmaker A250 (0.2 nozzle)",
     "Snapmaker A250 (0.4 nozzle)",

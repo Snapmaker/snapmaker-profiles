@@ -3,8 +3,7 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker PLA Rainbow @U1 0.4 nozzle",
-  "inherits": "Snapmaker PLA Rainbow @U1 base",
-  "filament_id": "SNPPRB001",
+  "inherits": "Snapmaker PLA Rainbow @base",
   "compatible_printers": [
     "Snapmaker U1 (0.4 nozzle)"
   ],
@@ -29,8 +28,14 @@
   "filament_density": [
     "1.21"
   ],
-  "filament_flow_ratio": ["0.96","0.97"],
-  "filament_max_volumetric_speed": ["16","40"],
+  "filament_flow_ratio": [
+    "0.96",
+    "0.97"
+  ],
+  "filament_max_volumetric_speed": [
+    "16",
+    "40"
+  ],
   "filament_multitool_ramming": [
     "1"
   ],
@@ -79,8 +84,12 @@
   "slow_down_min_speed": [
     "20"
   ],
-  "supertack_plate_temp": ["45"],
-  "supertack_plate_temp_initial_layer": ["45"],
+  "supertack_plate_temp": [
+    "45"
+  ],
+  "supertack_plate_temp_initial_layer": [
+    "45"
+  ],
   "temperature_vitrification": [
     "45"
   ],
@@ -90,6 +99,13 @@
   "textured_plate_temp_initial_layer": [
     "65"
   ],
-  "enable_pressure_advance": ["0","1"],
-  "filament_flow_support": ["standard","high_flow"]
+  "enable_pressure_advance": [
+    "0",
+    "1"
+  ],
+  "filament_flow_support": [
+    "standard",
+    "high_flow"
+  ],
+  "setting_id": "SMA-09-002"
 }

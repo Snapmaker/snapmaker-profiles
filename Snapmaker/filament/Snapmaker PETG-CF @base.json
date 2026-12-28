@@ -1,0 +1,145 @@
+{
+  "type": "filament",
+  "from": "system",
+  "instantiation": "false",
+  "name": "Snapmaker PETG-CF @base",
+  "inherits": "fdm_filament_petg_cf_category",
+  "pellet_flow_coefficient": [
+    "0.4157"
+  ],
+  "supertack_plate_temp": [
+    "35"
+  ],
+  "fan_cooling_layer_time": [
+    "10"
+  ],
+  "filament_multitool_ramming_flow": [
+    "10"
+  ],
+  "filament_loading_speed_start": [
+    "35"
+  ],
+  "filament_max_volumetric_speed": [
+    "6.4"
+  ],
+  "filament_unloading_speed_start": [
+    "35"
+  ],
+  "supertack_plate_temp_initial_layer": [
+    "35"
+  ],
+  "textured_plate_temp": [
+    "0"
+  ],
+  "during_print_exhaust_fan_speed": [
+    "60"
+  ],
+  "filament_cooling_initial_speed": [
+    "35"
+  ],
+  "filament_cooling_final_speed": [
+    "60"
+  ],
+  "nozzle_temperature_range_low": [
+    "220"
+  ],
+  "filament_loading_speed": [
+    "35"
+  ],
+  "filament_unload_time": [
+    "2"
+  ],
+  "fan_max_speed": [
+    "20"
+  ],
+  "filament_flow_support": [
+    "standard"
+  ],
+  "hot_plate_temp_initial_layer": [
+    "80"
+  ],
+  "filament_load_time": [
+    "2"
+  ],
+  "fan_min_speed": [
+    "0"
+  ],
+  "eng_plate_temp_initial_layer": [
+    "0"
+  ],
+  "filament_id": "SMB-03",
+  "temperature_vitrification": [
+    "178"
+  ],
+  "filament_vendor": [
+    "Snapmaker"
+  ],
+  "hot_plate_temp": [
+    "75"
+  ],
+  "filament_minimal_purge_on_wipe_tower": [
+    "0"
+  ],
+  "nozzle_temperature_range_high": [
+    "255"
+  ],
+  "eng_plate_temp": [
+    "0"
+  ],
+  "filament_flow_ratio": [
+    "0.95"
+  ],
+  "filament_unloading_speed": [
+    "35"
+  ],
+  "filament_retract_length_toolchange": [
+    "nil"
+  ],
+  "nozzle_temperature_initial_layer": [
+    "250"
+  ],
+  "filament_start_gcode": [
+    ""
+  ],
+  "complete_print_exhaust_fan_speed": [
+    "80"
+  ],
+  "nozzle_temperature": [
+    "230"
+  ],
+  "filament_end_gcode": [
+    ""
+  ],
+  "filament_cost": [
+    "40"
+  ],
+  "filament_cooling_moves": [
+    "2"
+  ],
+  "filament_multitool_ramming": [
+    "0"
+  ],
+  "bed_type": [
+    "Hot Plate"
+  ],
+  "filament_settings_id": [
+    "Snapmaker_PETG "
+  ],
+  "is_custom_defined": "0",
+  "overhang_fan_speed": [
+    "55"
+  ],
+  "textured_plate_temp_initial_layer": [
+    "0"
+  ],
+  "filament_multitool_ramming_volume": [
+    "0"
+  ],
+  "close_fan_the_first_x_layers": [
+    "2"
+  ],
+  "pressure_advance": [
+    "0.03"
+  ],
+  "compatible_printers": []
+}

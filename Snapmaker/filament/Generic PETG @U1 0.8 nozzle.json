@@ -3,8 +3,8 @@
     "from": "system",
     "instantiation": "true",
     "name": "Generic PETG @U1 0.8 nozzle",
-    "setting_id": "GFSG99",
-    "inherits": "Generic PETG @U1 base",
+    "setting_id": "GNB-99-004",
+    "inherits": "Generic PETG @base",
     "compatible_printers": [
         "Snapmaker U1 (0.8 nozzle)"
     ],

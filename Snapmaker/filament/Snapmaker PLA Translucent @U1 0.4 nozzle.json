@@ -3,7 +3,7 @@
     "from": "system",
     "instantiation": "true",
     "name": "Snapmaker PLA Translucent @U1 0.4 nozzle",
-    "inherits": "Snapmaker PLA Translucent @U1 base",
+    "inherits": "Snapmaker PLA Translucent @base",
     "compatible_printers": [
         "Snapmaker U1 (0.4 nozzle)"
     ],
@@ -61,7 +61,10 @@
     "filament_max_volumetric_speed": [
         "12"
     ],
-    "filament_minimal_purge_on_wipe_tower": ["15", "15"],
+    "filament_minimal_purge_on_wipe_tower": [
+        "15",
+        "15"
+    ],
     "filament_multitool_ramming": [
         "1"
     ],
@@ -111,7 +114,10 @@
     "pellet_flow_coefficient": [
         "0.4157"
     ],
-    "pressure_advance": ["0.02", "0.024"],
+    "pressure_advance": [
+        "0.02",
+        "0.024"
+    ],
     "required_nozzle_HRC": [
         "0"
     ],
@@ -133,14 +139,24 @@
     "filament_retract_length_toolchange": [
         "5"
     ],
-    "graphic_effect_plate_temp": ["70"],
-    "graphic_effect_plate_temp_initial_layer": ["70"],
+    "graphic_effect_plate_temp": [
+        "70"
+    ],
+    "graphic_effect_plate_temp_initial_layer": [
+        "70"
+    ],
     "supertack_plate_temp": [
         "45"
     ],
     "supertack_plate_temp_initial_layer": [
         "45"
     ],
-    "filament_flow_support": ["standard", "high_flow"],
-    "close_fan_the_first_x_layers": ["3"]
+    "filament_flow_support": [
+        "standard",
+        "high_flow"
+    ],
+    "close_fan_the_first_x_layers": [
+        "3"
+    ],
+    "setting_id": "SMA-06-002"
 }

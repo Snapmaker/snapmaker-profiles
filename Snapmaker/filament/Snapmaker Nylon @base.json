@@ -1,0 +1,14 @@
+{
+  "type": "filament",
+  "from": "system",
+  "instantiation": "false",
+  "name": "Snapmaker Nylon @base",
+  "inherits": "fdm_filament_pa_category",
+  "filament_id": "SME-99",
+  "filament_vendor": [
+    "Snapmaker"
+  ],
+  "filament_type": [
+    "PA"
+  ]
+}

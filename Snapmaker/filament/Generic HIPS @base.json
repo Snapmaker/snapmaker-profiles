@@ -1,0 +1,14 @@
+{
+    "type": "filament",
+    "from": "system",
+    "instantiation": "false",
+    "name": "Generic HIPS @base",
+    "inherits": "fdm_filament_hips_category",
+    "filament_id": "GNJ-99",
+    "filament_vendor": [
+        "Generic"
+    ],
+    "filament_type": [
+        "HIPS"
+    ]
+}

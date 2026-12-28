@@ -3,8 +3,8 @@
     "from": "system",
     "instantiation": "true",
     "name": "Snapmaker PLA SnapSpeed @U1 0.6 nozzle",
-    "setting_id": "1195313935016",
-    "inherits": "Snapmaker PLA SnapSpeed @U1 base",
+    "setting_id": "SMA-01-003",
+    "inherits": "Snapmaker PLA SnapSpeed @base",
     "compatible_printers": [
         "Snapmaker U1 (0.6 nozzle)"
     ],
@@ -26,8 +26,12 @@
     "filament_max_volumetric_speed": [
         "20"
     ],
-    "hot_plate_temp": ["65"],
-    "hot_plate_temp_initial_layer": ["65"],
+    "hot_plate_temp": [
+        "65"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "65"
+    ],
     "nozzle_temperature": [
         "220"
     ],
@@ -37,6 +41,10 @@
     "pressure_advance": [
         "0.02"
     ],
-    "supertack_plate_temp": ["45"],
-    "supertack_plate_temp_initial_layer": ["45"]
+    "supertack_plate_temp": [
+        "45"
+    ],
+    "supertack_plate_temp_initial_layer": [
+        "45"
+    ]
 }

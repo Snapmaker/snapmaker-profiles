@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "PolyLite PLA @J1 0.2 nozzle",
-  "setting_id": "431382384",
-  "inherits": "PolyLite PLA @J1 base",
+  "setting_id": "PN-99-006",
+  "inherits": "PolyLite PLA @base",
   "compatible_printers": [
     "Snapmaker J1 (0.2 nozzle)"
   ],

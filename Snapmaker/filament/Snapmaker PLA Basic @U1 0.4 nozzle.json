@@ -3,8 +3,8 @@
     "from": "system",
     "instantiation": "true",
     "name": "Snapmaker PLA Basic @U1 0.4 nozzle",
-    "setting_id": "1195313935011",
-    "inherits": "Snapmaker PLA Basic @U1 base",
+    "setting_id": "SMA-97-001",
+    "inherits": "Snapmaker PLA Basic @base",
     "compatible_printers": [
         "Snapmaker U1 (0.4 nozzle)"
     ],
@@ -288,8 +288,12 @@
     "graphic_effect_plate_temp_initial_layer": [
         "65"
     ],
-    "supertack_plate_temp": ["45"],
-    "supertack_plate_temp_initial_layer": ["45"],
+    "supertack_plate_temp": [
+        "45"
+    ],
+    "supertack_plate_temp_initial_layer": [
+        "45"
+    ],
     "default_filament_colour": [
         ""
     ],

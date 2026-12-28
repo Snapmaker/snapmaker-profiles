@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker PLA Eco @Dual 0.8 nozzle",
-  "setting_id": "1134628044",
-  "inherits": "Snapmaker PLA Eco @Dual base",
+  "setting_id": "SMA-99-002",
+  "inherits": "Snapmaker PLA Eco @base",
   "compatible_printers": [
     "Snapmaker A250 Dual (0.8 nozzle)",
     "Snapmaker A250 Dual BKit (0.8 nozzle)",
@@ -21,5 +21,32 @@
   ],
   "filament_max_volumetric_speed": [
     "12"
+  ],
+  "filament_cooling_initial_speed": [
+    "35"
+  ],
+  "filament_unload_time": [
+    "2"
+  ],
+  "filament_load_time": [
+    "2"
+  ],
+  "filament_unloading_speed": [
+    "35"
+  ],
+  "filament_loading_speed_start": [
+    "35"
+  ],
+  "filament_unloading_speed_start": [
+    "35"
+  ],
+  "filament_cooling_final_speed": [
+    "60"
+  ],
+  "filament_loading_speed": [
+    "35"
+  ],
+  "filament_cooling_moves": [
+    "2"
   ]
 }

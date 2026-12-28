@@ -3,8 +3,8 @@
     "from": "system",
     "instantiation": "true",
     "name": "Snapmaker PLA SnapSpeed @U1 0.2 nozzle",
-    "setting_id": "1195313935011",
-    "inherits": "Snapmaker PLA SnapSpeed @U1 base",
+    "setting_id": "SMA-01-001",
+    "inherits": "Snapmaker PLA SnapSpeed @base",
     "filament_flow_ratio": [
         "1.01"
     ],
@@ -41,6 +41,10 @@
     "pellet_flow_coefficient": [
         "0.4157"
     ],
-    "supertack_plate_temp": ["45"],
-    "supertack_plate_temp_initial_layer": ["45"]
+    "supertack_plate_temp": [
+        "45"
+    ],
+    "supertack_plate_temp_initial_layer": [
+        "45"
+    ]
 }

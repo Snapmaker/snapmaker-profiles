@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker PLA",
-  "setting_id": "1865051461",
-  "inherits": "fdm_filament_pla_category",
+  "setting_id": "SMA-96-001",
+  "inherits": "Snapmaker PLA @base",
   "compatible_printers": [
     "Snapmaker A250 (0.2 nozzle)",
     "Snapmaker A250 (0.4 nozzle)",

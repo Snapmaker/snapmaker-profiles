@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker ABS @Dual 0.2 nozzle",
-  "setting_id": "2402717089",
-  "inherits": "Snapmaker ABS @Dual base",
+  "setting_id": "SMC-01-001",
+  "inherits": "Snapmaker ABS @base",
   "compatible_printers": [
     "Snapmaker A250 Dual (0.2 nozzle)",
     "Snapmaker A250 Dual BKit (0.2 nozzle)",
@@ -75,5 +75,8 @@
   ],
   "slow_down_min_speed": [
     "20"
+  ],
+  "fan_min_speed": [
+    "15"
   ]
 }

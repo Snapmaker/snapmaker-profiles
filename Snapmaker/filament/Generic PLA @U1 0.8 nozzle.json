@@ -3,8 +3,8 @@
     "from": "system",
     "instantiation": "true",
     "name": "Generic PLA @U1 0.8 nozzle",
-    "setting_id": "GFSL99",
-    "inherits": "Generic PLA @U1 base",
+    "setting_id": "GNA-99-004",
+    "inherits": "Generic PLA @base",
     "compatible_printers": [
         "Snapmaker U1 (0.8 nozzle)"
     ],

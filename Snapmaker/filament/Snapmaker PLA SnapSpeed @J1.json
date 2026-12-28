@@ -3,8 +3,8 @@
     "from": "system",
     "instantiation": "true",
     "name": "Snapmaker PLA SnapSpeed @J1",
-    "setting_id": "28360872781",
-    "inherits": "fdm_filament_pla_hs_category",
+    "setting_id": "SMA-01-007",
+    "inherits": "Snapmaker PLA SnapSpeed @base",
     "compatible_printers": [
         "Snapmaker J1 (0.2 nozzle)",
         "Snapmaker J1 (0.4 nozzle)",

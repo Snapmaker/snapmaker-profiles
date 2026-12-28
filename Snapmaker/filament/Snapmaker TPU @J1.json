@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker TPU @J1",
-  "setting_id": "1751294412",
-  "inherits": "fdm_filament_tpu_unspecified_category",
+  "setting_id": "SMD-99-006",
+  "inherits": "Snapmaker TPU @base",
   "compatible_printers": [
     "Snapmaker J1 (0.4 nozzle)",
     "Snapmaker J1 (0.6 nozzle)",

@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker PETG @0.2 nozzle",
-  "setting_id": "1835906521",
-  "inherits": "fdm_filament_petg_category",
+  "setting_id": "SMB-99-012",
+  "inherits": "Snapmaker PETG @base",
   "compatible_printers": [
     "Snapmaker A250 (0.2 nozzle)",
     "Snapmaker A250 BKit (0.2 nozzle)",

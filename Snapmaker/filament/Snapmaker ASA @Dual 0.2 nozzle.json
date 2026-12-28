@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker ASA @Dual 0.2 nozzle",
-  "setting_id": "2698003242",
-  "inherits": "Snapmaker ASA @Dual base",
+  "setting_id": "SMC-02-001",
+  "inherits": "Snapmaker ASA @base",
   "compatible_printers": [
     "Snapmaker A250 Dual (0.2 nozzle)",
     "Snapmaker A250 Dual BKit (0.2 nozzle)",

@@ -3,8 +3,8 @@
     "from": "system",
     "instantiation": "true",
     "name": "Snapmaker PLA Silk @U1 0.6 nozzle",
-    "setting_id": "1195313935011",
-    "inherits": "Snapmaker PLA Silk @U1 base",
+    "setting_id": "SMA-03-005",
+    "inherits": "Snapmaker PLA Silk @base",
     "compatible_printers": [
         "Snapmaker U1 (0.6 nozzle)"
     ],
@@ -38,8 +38,116 @@
     "filament_flow_support": [
         "standard"
     ],
-    "supertack_plate_temp": ["45"],
-    "supertack_plate_temp_initial_layer": ["45"],
-    "graphic_effect_plate_temp": ["70"],
-    "graphic_effect_plate_temp_initial_layer": ["70"]
+    "supertack_plate_temp": [
+        "45"
+    ],
+    "supertack_plate_temp_initial_layer": [
+        "45"
+    ],
+    "graphic_effect_plate_temp": [
+        "70"
+    ],
+    "graphic_effect_plate_temp_initial_layer": [
+        "70"
+    ],
+    "filament_retraction_length": [
+        "0.4"
+    ],
+    "cool_plate_temp_initial_layer": [
+        "60"
+    ],
+    "cool_plate_temp": [
+        "60"
+    ],
+    "filament_z_hop_types": [
+        "Slope Lift"
+    ],
+    "textured_plate_temp": [
+        "65"
+    ],
+    "filament_cooling_initial_speed": [
+        "2.2"
+    ],
+    "filament_wipe": [
+        "1"
+    ],
+    "filament_unload_time": [
+        "2"
+    ],
+    "slow_down_min_speed": [
+        "20"
+    ],
+    "filament_load_time": [
+        "2"
+    ],
+    "eng_plate_temp_initial_layer": [
+        "60"
+    ],
+    "temperature_vitrification": [
+        "45"
+    ],
+    "filament_minimal_purge_on_wipe_tower": [
+        "15"
+    ],
+    "filament_unloading_speed": [
+        "90"
+    ],
+    "additional_cooling_fan_speed": [
+        "100"
+    ],
+    "complete_print_exhaust_fan_speed": [
+        "70"
+    ],
+    "filament_cost": [
+        "25.4"
+    ],
+    "overhang_fan_threshold": [
+        "50%"
+    ],
+    "is_custom_defined": "0",
+    "pressure_advance": [
+        "0.015"
+    ],
+    "filament_loading_speed_start": [
+        "3"
+    ],
+    "filament_unloading_speed_start": [
+        "100"
+    ],
+    "during_print_exhaust_fan_speed": [
+        "70"
+    ],
+    "enable_pressure_advance": [
+        "0"
+    ],
+    "filament_cooling_final_speed": [
+        "3.4"
+    ],
+    "filament_loading_speed": [
+        "28"
+    ],
+    "required_nozzle_HRC": [
+        "0"
+    ],
+    "eng_plate_temp": [
+        "60"
+    ],
+    "filament_end_gcode": [
+        "; filament end gcode \n"
+    ],
+    "filament_cooling_moves": [
+        "4"
+    ],
+    "filament_multitool_ramming": [
+        "1"
+    ],
+    "filament_retraction_speed": [
+        "nil"
+    ],
+    "filament_settings_id": [
+        ""
+    ],
+    "textured_plate_temp_initial_layer": [
+        "65"
+    ]
 }

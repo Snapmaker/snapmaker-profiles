@@ -1,0 +1,11 @@
+{
+    "type": "filament",
+    "from": "system",
+    "instantiation": "false",
+    "name": "Generic ABS @base",
+    "inherits": "fdm_filament_abs_category",
+    "filament_vendor": [
+        "Generic"
+    ],
+    "filament_id": "GNC-01"
+}

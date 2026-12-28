@@ -1,0 +1,15 @@
+{
+    "type": "filament",
+    "from": "system",
+    "instantiation": "false",
+    "name": "Generic PLA @base",
+    "inherits": "fdm_filament_pla_category",
+    "filament_adhesiveness_category": ["100"],
+    "filament_vendor": [
+        "Generic"
+    ],
+    "filament_type": [
+        "PLA"
+    ],
+    "filament_id": "GNA-99"
+}

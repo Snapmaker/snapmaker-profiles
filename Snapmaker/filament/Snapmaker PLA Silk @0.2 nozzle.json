@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker PLA Silk @0.2 nozzle",
-  "setting_id": "3051834979",
-  "inherits": "fdm_filament_pla_silk_category",
+  "setting_id": "SMA-03-008",
+  "inherits": "Snapmaker PLA Silk @base",
   "compatible_printers": [
     "Snapmaker A250 (0.2 nozzle)",
     "Snapmaker A250 BKit (0.2 nozzle)",

@@ -3,8 +3,8 @@
     "from": "system",
     "instantiation": "true",
     "name": "Generic ABS @U1 0.8 nozzle",
-    "setting_id": "GFSB99",
-    "inherits": "Generic ABS @U1 base",
+    "setting_id": "GNC-01-004",
+    "inherits": "Generic ABS @base",
     "compatible_printers": [
         "Snapmaker U1 (0.8 nozzle)"
     ],

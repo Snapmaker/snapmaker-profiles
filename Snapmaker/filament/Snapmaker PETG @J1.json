@@ -3,8 +3,8 @@
   "from": "system",
   "instantiation": "true",
   "name": "Snapmaker PETG @J1",
-  "setting_id": "613683209",
-  "inherits": "fdm_filament_petg_category",
+  "setting_id": "SMB-99-014",
+  "inherits": "Snapmaker PETG @base",
   "compatible_printers": [
     "Snapmaker J1 (0.4 nozzle)",
     "Snapmaker J1 (0.6 nozzle)"
@@ -153,7 +153,9 @@
   "supertack_plate_temp_initial_layer": [
     "35"
   ],
-  "temperature_vitrification": ["70"],
+  "temperature_vitrification": [
+    "70"
+  ],
   "textured_plate_temp": [
     "0"
   ],

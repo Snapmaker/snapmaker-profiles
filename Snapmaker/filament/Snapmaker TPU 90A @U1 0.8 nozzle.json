@@ -3,9 +3,8 @@
     "from": "system",
     "instantiation": "true",
     "name": "Snapmaker TPU 90A @U1 0.8 nozzle",
-    "setting_id": "GFSR99",
-    "filament_id": "GFU99",
-    "inherits": "Snapmaker TPU 90A @U1 base",
+    "setting_id": "SMD-02-003",
+    "inherits": "Snapmaker TPU 90A @base",
     "filament_max_volumetric_speed": [
         "3.5"
     ],
@@ -36,6 +35,10 @@
     "pellet_flow_coefficient": [
         "0.4157"
     ],
-    "supertack_plate_temp": ["0"],
-    "supertack_plate_temp_initial_layer": ["0"]
+    "supertack_plate_temp": [
+        "0"
+    ],
+    "supertack_plate_temp_initial_layer": [
+        "0"
+    ]
 }

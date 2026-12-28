@@ -3,5 +3,6 @@
     "from": "system",
     "instantiation": "false",
     "name": "Polymaker Tough PLA Family @U1 base",
-    "inherits": "fdm_filament_pla_category"
+    "inherits": "fdm_filament_pla_category",
+    "filament_adhesiveness_category": ["100"]
 }
