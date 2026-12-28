@@ -2,5 +2,9 @@
   "type": "filament",
   "from": "system",
   "instantiation": "false",
-  "name": "fdm_filament_common"
+  "name": "fdm_filament_common",
+  "filament_ironing_flow": ["nil"],
+  "filament_ironing_spacing": ["nil"],
+  "filament_ironing_inset": ["nil"],
+  "filament_ironing_speed": ["nil"]
 }

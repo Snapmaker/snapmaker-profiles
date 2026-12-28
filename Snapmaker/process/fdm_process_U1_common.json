@@ -73,5 +73,8 @@
     "prime_tower_width": "35",
     "wall_generator": "classic",
     "compatible_printers": [],
-    "exclude_object": "1"
+    "exclude_object": "1",
+    "combine_brims": "0",
+    "ironing_angle": "0",
+    "ironing_angle_fixed": "0"
 }
