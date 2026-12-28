@@ -190,5 +190,8 @@
   "exclude_object": "0",
   "timelapse_type": "0",
   "gap_fill_enabled": "0",
-  "single_extruder_multi_material_priming": "0"
+  "single_extruder_multi_material_priming": "0",
+  "combine_brims": "0",
+  "ironing_angle": "0",
+  "ironing_angle_fixed": "0"
 }
